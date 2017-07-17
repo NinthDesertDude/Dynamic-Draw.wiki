@@ -1,2 +1,2 @@
-**Users, see the documentation.**  
-**Developers, see the roadmap.**
+**Users, see the [user documentation](https://github.com/JoshuaLamusga/Brush-Factory/wiki/User-Documentation).**  
+**Developers, see the [road map](https://github.com/JoshuaLamusga/Brush-Factory/wiki/Roadmap).**
