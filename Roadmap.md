@@ -1,6 +1,3 @@
-## Issues
-Translucent pixels are darkened around the edges of the brush as it is applied, or when plugin changes are applied. Max darkening is at RGB of 128, 128, 128. Likely GDI+ internal error.
- 
 ## Features to Add
 - Make scrollbars automatically appear in display canvas area for scrolling
 it up/down easier when zoomed in.
