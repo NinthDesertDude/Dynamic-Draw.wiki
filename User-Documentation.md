@@ -151,8 +151,8 @@ These options work like the options in the Jitter tab, but deal with the color o
 *Lock Alpha*: When this checkbox is active, all changes in transparency are discarded when you finish a brush stroke by releasing the left mouse button. This can be useful when you only want to change the colors in the image without affecting the transparency, like when you have black text on a transparent background and you want to color it.  
 ![Lock Alpha](http://i.imgur.com/5VMo2qv.png)
 
-*Symmetry*: You can set symmetrical drawing on so that as you draw, your drawings are mirrored across the horizontal and/or vertical axes. It makes drawing symmetrical objects, like butterflies, much easier.  
-![Symmetry](http://i.imgur.com/E2RIcmT.png)
+*Symmetry*: You can set symmetrical drawing on so that as you draw, your drawings are mirrored horizontally, vertically, or radially. It makes drawing symmetrical objects, like butterflies, much easier.  
+![Symmetry](http://i.imgur.com/lfirHk1.png)
 
 *Clear Custom Brushes*: Clicking this button will discard all brushes that you have added. If you use the option to automatically add images from select locations when the plugin starts, it will not change that setting.  
 ![Clear Custom Brushes](http://i.imgur.com/nujiW58.png)
