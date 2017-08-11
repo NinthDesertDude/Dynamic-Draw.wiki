@@ -40,6 +40,9 @@ PresentationCore dll just to read input keys.
 and extract it. You know, mvc or mvvm or stuff like that.
 
 ## Change Log
+### Version 1.5
+- _new_ Radial symmetry options are now available, from 3-pt to 12-pt radial drawing.
+
 ### Version 1.4
 - _new_ Added symmetry options under the Misc. brush options section.
 - _new_ Added a horizontal 'line' brush as a variation of the line from version 1.0.
