@@ -40,6 +40,10 @@ PresentationCore dll just to read input keys.
 and extract it. You know, mvc or mvvm or stuff like that.
 
 ## Change Log
+### Version 1.6
+- _new_ Added Photoshop brush file support (.abr)
+- _tweak_ Additional shortcuts. Hold [ and ] to increase/decrease brush size. Hold Ctrl to speed it up. Hold R or A to affect rotation/alpha instead.
+
 ### Version 1.5
 - _new_ Radial symmetry options are now available, from 3-pt to 12-pt radial drawing.
 
