@@ -62,17 +62,17 @@ Each tab has its own settings.
 ![Colorize Brush](http://i.imgur.com/5zwpPsh.png)
 
 *Brush Transparency*: When you draw with the brush, this determines how transparent the brush stroke is. For example, if you have 100% transparency, you won't see anything when you draw. If you have 0% transparency, whatever you draw over will be obscured completely by the brush image. If you have 50% transparency, it will appear like it's half-transparent.
-> **Tip** You can hold Ctrl + A while moving the mouse wheel up and down to increase and decrease the transparency of the brush; respectively.
+> **Tip** You can hold Ctrl + A while moving the mouse wheel up and down to increase and decrease the transparency of the brush; respectively. Alternatively, Hold A and use [ to increase or ] to decrease it, and hold Ctrl to do it faster.
 
 ![Brush Transparency](http://i.imgur.com/6JsR2gr.png)
 
 *Brush Rotation*: This is the tilt of the brush, which goes from -180 to 180 degrees. Negative tilt rotates the image counter-clockwise and positive tilt rotates it clockwise.
-> **Tip** You can hold Ctrl + R while moving the mouse wheel up and down to tilt the brush counter-clockwise and clockwise; respectively.
+> **Tip** You can hold Ctrl + R while moving the mouse wheel up and down to tilt the brush counter-clockwise and clockwise; respectively. Alternatively, Hold R and use [ to increase or ] to decrease it, and hold Ctrl to do it faster.
 
 ![Brush Rotation](http://i.imgur.com/cjY7l2U.png)
 
 *Brush Size*: This determines how large the brush is (in pixels). You can see this by hovering the mouse over the canvas and looking at how large the rectangle is.
-> **Tip** You can hold Ctrl + S while moving the mouse wheel up and down to increase and decrease the brush size; respectively.
+> **Tip** You can hold Ctrl + S while moving the mouse wheel up and down to increase and decrease the brush size; respectively. Alternatively, use [ to increase or ] to decrease it, and hold Ctrl to do it faster.
 
 ![Brush Size](http://i.imgur.com/cKbmnrl.png)
 
