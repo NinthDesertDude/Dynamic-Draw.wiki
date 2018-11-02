@@ -1,2 +1,2 @@
-Users, see [how to use Brush Factory](https://github.com/JoshuaLamusga/Brush-Factory/wiki/How-to-Use-Brush-Factory).
+Users, see [how to use Brush Factory](https://github.com/JoshuaLamusga/Brush-Factory/wiki/How-to-Use-Brush-Factory).   
 Developers, see the [developer documentation](https://github.com/JoshuaLamusga/Brush-Factory/wiki/Developer-Documentation).
