@@ -57,7 +57,7 @@ Each tab has its own settings.
 
 *Add Brushes*: Clicking this button opens a dialog box that lets you browse your computer for images to add as brushes. When images are added, they appear at the bottom of the list. It supports most formats, including limited support for photoshop brushes (.abr).
 
-![Add Brushes](https://imgur.com/Nfgwbit)
+![Add Brushes](https://imgur.com/Nfgwbit.png)
 
 *Brush Color*: Clicking this button opens a dialog box that lets you choose the color to use for the brush. It's black by default, but it can be changed.  
 ![Brush Color](http://i.imgur.com/1nYjMPu.png)
