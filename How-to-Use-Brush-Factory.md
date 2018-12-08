@@ -19,14 +19,14 @@ On the right side of the screen is the settings. The top of the settings is divi
 ### How to Draw
 To draw with the brush, left-click and hold down the mouse while moving it. To stop drawing, release the button. If you are zoomed in and try to draw beyond the visible screen, the image will automatically pan for you. The rectangular brush region is hidden when drawing.
 
-To move the image around when zoomed in, click the middle mouse button and hold it down while moving the mouse. To stop panning, release the button.
+To move the image around when zoomed in, hold control and the left mouse button while moving the mouse. To stop panning, release the mouse.
 
 ### Drawing With a Selection
 If you make a selection before opening the plugin, you will see that selection as a light area with all the non-selected pixels darkened. Anything you draw in the darkened area will not be applied when you apply the plugin, since only the selected pixels are affected. The white area in the image below is the selected area.  
 ![Selection on Canvas](http://i.imgur.com/Je9LrXr.png)
 
 ### Setting the Canvas Background
-You can right-click the canvas to open a dialog that lets you set the color of the white rectangle. It can be transparent, white, black, or replaced by the image on the clipboard.
+You can right-click the canvas to open a dialog that lets you set the color of the background for transparent regions (white rectangle). It can be transparent, white, black, or replaced by the image on the clipboard.
 
 > **Tip** When working with multiple layers, to see the layers underneath the current layer, merge them down before opening the plugin, copy the merged layer, and undo the merge. Now that it's on the clipboard, open the plugin and right-click to set the image on the clipboard. You can now see the layers underneath the current layer.
 
