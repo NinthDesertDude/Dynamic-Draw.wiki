@@ -49,11 +49,15 @@ Each tab has its own settings.
 
 ![Canvas Zoom](http://i.imgur.com/hanNeBw.png)
 
-*Brushes*: This box shows a picture of the current brush you use to draw with. If you click the box, it shows a list of all the brushes you have loaded that you can use. At the bottom of the list is a button called "Add Brushes". Clicking on that opens a dialog box that lets you browse your computer for images to add to the brushes. When images are added, they appear at the bottom of the list, with "Add Brushes" at the very end. You can load most .abr files (photoshop brushes).
+*Brushes*: This box shows pictures of the current brush you use to draw with. Click a picture to make it your active drawing brush. If you hover the mouse over a brush, it will display its name if it's a built-in brush, otherwise it shows where the brush was loaded from.
 
 > **Tip** If a brush is added without any transparency in it, the brightness of the image will be used to compute transparency, which works well with black-and-white images. If there is any transparency at all, the existing transparency will be used instead.
 
-![Brushes](http://i.imgur.com/ydG3FYc.png)
+![Brushes](https://imgur.com/Y1uidTz.png)
+
+*Add Brushes*: Clicking this button opens a dialog box that lets you browse your computer for images to add as brushes. When images are added, they appear at the bottom of the list. It supports most formats, including limited support for photoshop brushes (.abr).
+
+![Add Brushes](https://imgur.com/Nfgwbit)
 
 *Brush Color*: Clicking this button opens a dialog box that lets you choose the color to use for the brush. It's black by default, but it can be changed.  
 ![Brush Color](http://i.imgur.com/1nYjMPu.png)
