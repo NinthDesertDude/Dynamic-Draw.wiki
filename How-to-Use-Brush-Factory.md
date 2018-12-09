@@ -19,7 +19,7 @@ On the right side of the screen is the settings. The top of the settings is divi
 ### How to Draw
 To draw with the brush, left-click and hold down the mouse while moving it. To stop drawing, release the button. If you are zoomed in and try to draw beyond the visible screen, the image will automatically pan for you. The rectangular brush region is hidden when drawing.
 
-To move the image around when zoomed in, hold control and the left mouse button while moving the mouse. To stop panning, release the mouse.
+To move the image around when zoomed in, hold middle mouse button or control with the left mouse button while moving the mouse. To stop panning, release the mouse.
 
 ### Drawing With a Selection
 If you make a selection before opening the plugin, you will see that selection as a light area with all the non-selected pixels darkened. Anything you draw in the darkened area will not be applied when you apply the plugin, since only the selected pixels are affected. The white area in the image below is the selected area.  
