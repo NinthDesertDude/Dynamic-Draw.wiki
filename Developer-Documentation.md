@@ -1,23 +1,14 @@
-## Features to Add
-- Make scrollbars automatically appear in display canvas area for scrolling
-it up/down easier when zoomed in.
-- Can't zoom into the mouse position yet. Would be nice.
-- Publish extra brushes.
-- Help, documentation, and tutorials.
-- Handle localization.
-- Presets.
-- Brush strokes are drawn on a separate surface. Have a feature to mix only up
-to 255 alpha. Colors are never overwritten once a pixel is fully opaque.
+## Future Features and Considerations
+- Tutorials, support more locales
+- Scrollbars for panning, zooming to mouse instead of center screen.
+- Save settings per-brush, persist settings between sessions, save/load/delete setting presets
 - Smooth drawing (track last mouse position, refresh it on zoom or pan, and lerp()).
-
-## Features to Consider
-- Color shifting
-- Dynamics based on mouse speed or direction
-- Brush strokes in overwrite mode instead of blending
-- Dynamics based on a full stroke
+- Show rotation on the square with a triangle indicating which direction is up OR get and draw the brush outline, which could be intensive
+- Overhaul the jitter tab to use dynamic behaviors which execute while drawing or when you start a stroke. A behavior sets, jitters or shifts an attribute (red, green, blue, hue, saturation, value, alpha, rotation, size, x pos, y pos, position with mouse, position with mouse +90 deg) with a constant or value (based on distance from stroke start, speed, direction, tablet pressure). Position with mouse is parallel to mouse direction and perpendicular to position with mouse +90 degrees. Jitter and shifting an attribute is only available while drawing. Shifting also has an interpolation type [linear, quadratic, cubic], start/end range specified as a percent, and an end behavior when the value reaches min/max range, in which hue and rotation loop and everything else reverses.
+- Apply brush strokes only at linear intervals between last and current mouse position where each interval is 1/10 brush width. Set mouse position to remainder. Optional mode called linear drawing. Maybe option to change interval.
+- Blend modes (including overwrite mode)
 - Save the last viewed directory for adding brushes
-- Option to make lines between strokes with the image. Option to set the
-density of the brush drawing like this.
+- Save the custom color palette in colors dialog
 - Some way to set the rotation origin, which is currently the center of the
 image.
 - Dynamics based on each brush stroke. Each stroke has beginning settings
@@ -29,17 +20,21 @@ redraws in-place.
 - Consider setting presets and a button to reset to default.
 
 ## Refactoring
-- Look for TODO stuff left over and do it.  
+- Look for TODO stuff left over and do it.
 - Move all the fancy customized code out of the Designer file and into an
 appropriate model.  
-- Move the Utils to the non-constructor, non-events methods, or move them
-to Utils.  
-- If you're bored, look for alternatives to using the entire
-PresentationCore dll just to read input keys.
-- Find all the vital functionality in the cluttered wasteland of gui code
-and extract it. You know, mvc or mvvm or stuff like that.
 
 ## Change Log
+### Version 1.7
+- _new_ Bigger image view for selecting brushes, and "add brushes" is now shown as a button.
+- _bugfix_ Transparency darkening issue is gone.
+- _tweak_ The interface is no longer paused while loading brushes.
+- _tweak_ Removed random max alpha due to lack of use and bad functionality. You can use random min alpha instead.
+- _tweak_ Hold control and use left mouse to pan image instead of middle mouse button. Now displays a hand icon when holding control.
+- _tweak_ maximum brush size increased to 1000 by request. It may lag.
+- _tweak_ Default brushes load in reverse order.
+- _tweak_ Settings are now saved to a file instead of Windows registry for portable PDN.
+
 ### Version 1.6
 - _new_ Added Photoshop brush file support (.abr)
 - _tweak_ Additional shortcuts. Hold [ and ] to increase/decrease brush size. Hold Ctrl to speed it up. Hold R or A to affect rotation/alpha instead.
@@ -76,7 +71,7 @@ list in the form's code-behind constructor method.
 - To add new controls, add to the form designer. Then, set up MouseEnter for
 tooltip and ValueChanged for trackbars. Trackbars with text labels will need
 to update the text in ValueChanged. All text and tooltips should be registered
-through the Globalization resources file.  
+through the Localization resources file.  
 - To add a new persistent setting, add to PersistentSettings class and its
 constructors. In form's code-behind, add to InitInitialToken(),
 InitTokenFromDialog(), and InitDialogFromToken().  
