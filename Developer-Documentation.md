@@ -1,18 +1,15 @@
 ## Future Features and Considerations
 - Tutorials, support more locales
-- Scrollbars for panning, zooming to mouse instead of center screen.
+- Scrollbars for panning
 - Save settings per-brush, persist settings between sessions, save/load/delete setting presets
 - Smooth drawing (track last mouse position, refresh it on zoom or pan, and lerp()).
 - Show rotation on the square with a triangle indicating which direction is up OR get and draw the brush outline, which could be intensive
 - Overhaul the jitter tab to use dynamic behaviors which execute while drawing or when you start a stroke. A behavior sets, jitters or shifts an attribute (red, green, blue, hue, saturation, value, alpha, rotation, size, x pos, y pos, position with mouse, position with mouse +90 deg) with a constant or value (based on distance from stroke start, speed, direction, tablet pressure). Position with mouse is parallel to mouse direction and perpendicular to position with mouse +90 degrees. Jitter and shifting an attribute is only available while drawing. Shifting also has an interpolation type [linear, quadratic, cubic], start/end range specified as a percent, and an end behavior when the value reaches min/max range, in which hue and rotation loop and everything else reverses.
-- Apply brush strokes only at linear intervals between last and current mouse position where each interval is 1/10 brush width. Set mouse position to remainder. Optional mode called linear drawing. Maybe option to change interval.
 - Blend modes (including overwrite mode)
 - Save the last viewed directory for adding brushes
 - Save the custom color palette in colors dialog
 - Some way to set the rotation origin, which is currently the center of the
 image.
-- Dynamics based on each brush stroke. Each stroke has beginning settings
-and some incremental effect. At least consider alpha.
 - While a drawing is in progress, store it on a separate layer. This opens
 avenues for improving undo/redo, applying blending and overwriting, and so on.
 - Hold a button to trigger mouse_move event continuously so the brush
@@ -25,6 +22,10 @@ redraws in-place.
 appropriate model.  
 
 ## Change Log
+### Version 1.8
+- _new_ Brush density option in Other tab to control how often the brush is repeated. This highly affects how drawing behaves. 10 by default. Set to 0 to turn off speed control.
+- _tweak_ Clipboard background now fills in transparent regions with a checkerboard pattern.
+
 ### Version 1.7
 - _new_ Bigger image view for selecting brushes, and "add brushes" is now shown as a button.
 - _bugfix_ Transparency darkening issue is gone.
