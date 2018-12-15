@@ -8,18 +8,14 @@
 - Blend modes (including overwrite mode)
 - Save the last viewed directory for adding brushes
 - Save the custom color palette in colors dialog
-- Some way to set the rotation origin, which is currently the center of the
-image.
-- While a drawing is in progress, store it on a separate layer. This opens
-avenues for improving undo/redo, applying blending and overwriting, and so on.
-- Hold a button to trigger mouse_move event continuously so the brush
-redraws in-place.
+- Some way to set the rotation origin, which is currently the center of the image.
+- While a drawing is in progress, store it on a separate layer. This opens avenues for improving undo/redo, applying blending and overwriting, and so on.
 - Consider setting presets and a button to reset to default.
 
 ## Refactoring
 - Look for TODO stuff left over and do it.
 - Move all the fancy customized code out of the Designer file and into an
-appropriate model.  
+appropriate model.
 
 ## Change Log
 ### Version 1.8
