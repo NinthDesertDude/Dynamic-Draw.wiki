@@ -18,6 +18,9 @@
 appropriate model.
 
 ## Change Log
+### Version 1.9
+- _new_ Added a color picker so users can select colors from the canvas.
+
 ### Version 1.8
 - _new_ Brush density option in Other tab to control how often the brush is repeated. This highly affects how drawing behaves. 10 by default. Set to 0 to turn off speed control.
 - _tweak_ Clipboard background now fills in transparent regions with a checkerboard pattern.
