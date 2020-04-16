@@ -13,7 +13,7 @@ The white rectangle is called the canvas. The cursor is hidden when you hover ov
 At the bottom of the screen is the help bar, which describes what everything does. If you forget what something does, just hover the mouse over that object and read the text at the bottom.
 
 On the right side of the screen is the settings. The top of the settings is divided into four buttons called tabs, and each one has its own settings you can play with.  
-![Plugin Layout](http://i.imgur.com/9d0Q0Ot.png)
+![Plugin Layout](https://i.imgur.com/VfWwkGm.png)
 
 ## Canvas Behavior
 ### How to Draw
