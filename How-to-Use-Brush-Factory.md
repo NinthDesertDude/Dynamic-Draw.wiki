@@ -59,7 +59,7 @@ Each tab has its own settings.
 
 ![Add Brushes](https://imgur.com/Nfgwbit.png)
 
-*Color Picker*: Clicking this button changes the cursor to a syringe while the user is hovered over the canvas. When the user clicks anywhere on the canvas, the color the active color becomes the color they clicked on. Keyboard shortcut: K.
+*Color Picker*: Clicking this button changes the cursor to a syringe while the user is hovered over the canvas. When the user clicks anywhere on the canvas, the color the active color becomes the color they clicked on.  
 ![Color Picker](https://i.imgur.com/fHRUb6a.png)
 > **Tip** You can press K to switch to the color picker tool. Press B or click to switch back to the brush tool.
 
