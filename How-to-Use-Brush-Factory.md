@@ -59,6 +59,10 @@ Each tab has its own settings.
 
 ![Add Brushes](https://imgur.com/Nfgwbit.png)
 
+*Color Picker*: Clicking this button changes the cursor to a syringe while the user is hovered over the canvas. When the user clicks anywhere on the canvas, the color the active color becomes the color they clicked on. Keyboard shortcut: K.
+
+![Color Picker](https://i.imgur.com/fHRUb6a.png)
+
 *Brush Color*: Clicking this button opens a dialog box that lets you choose the color to use for the brush. It's black by default, but it can be changed.  
 ![Brush Color](http://i.imgur.com/1nYjMPu.png)
 
