@@ -11,6 +11,7 @@
 - Some way to set the rotation origin, which is currently the center of the image.
 - While a drawing is in progress, store it on a separate layer. This opens avenues for improving undo/redo, applying blending and overwriting, and so on.
 - Consider setting presets and a button to reset to default.
+- GPU acceleration
 
 ## Refactoring
 - Look for TODO stuff left over and do it.
@@ -18,6 +19,10 @@
 appropriate model.
 
 ## Change Log
+### Version 2.0
+- _new_ Added options to jitter hue, saturation, and value
+- _tweak_ Adjusted the layout of the jitter tab controls
+
 ### Version 1.9
 - _new_ Added a color picker so users can select colors from the canvas.
 
