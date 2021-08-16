@@ -19,6 +19,10 @@
 appropriate model.
 
 ## Change Log
+### Version 2.3
+- _bugfix_ Canvas DPI issue fixed where the background image size shown wasn't constrained to the canvas proportions
+- _bugfix_ Updated to work with the next release of paint.net 4.3
+
 ### Version 2.0
 - _new_ Added options to jitter hue, saturation, and value
 - _tweak_ Adjusted the layout of the jitter tab controls
