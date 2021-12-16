@@ -160,7 +160,7 @@ Each section has its own settings.
 
 ![lock alpha example](https://i.imgur.com/Tbeeyi4.png)
 
-## Jitter Basics Section
+## Jitter - Basics Section
 Every time the mouse moves as you draw, a number between 0 and the displayed value for one of these settings is generated. That number is used to change the default setting. This has the effect of visually 'jittering' the brush as you draw.
 
 ![Jitter - Basics section](https://i.imgur.com/z2anANf.png)
