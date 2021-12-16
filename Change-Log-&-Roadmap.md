@@ -73,3 +73,34 @@
 - _bugfix_ Non-square images are padded to be square so they rotate properly.
 - _bugfix_ With "rotate to mouse" turned on, the first click is now ignored so mouse angle can be calculated.
 - _bugfix_ Loading, undo, and redo don't have transparency issues any more. Finalizing and drawing still do.
+
+## Roadmap
+There is no set roadmap at the moment. Supporting layers is the highest priority, but layer data can't be read and recreating layers is both exhausting and doomed since there's no sane way to save them. Defining selections is also highly useful, but that work loses half its importance without layers.
+
+The _feasible_ high-priority considerations largely center around more dynamic behaviors, better tablet integration, more blend modes, better color palette / color selection, multi-image brushes, a spacebar menu for typing in commands, and much better shortcut experiences (customizable, with a high value right-click menu)
+
+- Support tablets alternatively through the Windows Ink API, and add tablet button shortcut handling
+- While a drawing is in progress, store it on a separate layer. This opens avenues for most blend modes and improving undo/redo
+- Improved color selection, including both primary and secondary
+
+## Future Roadmap
+These items can be completed at any time as convenient along the way to the major items.
+
+- Add multi-image brushes. This work requires associated dynamic behaviors to be meaningful
+- Add "on brush stroke" for dynamic behavior triggers
+- Add distance from stroke start, speed, direction, time, and interval time as for dynamic behavior strength
+- Add tablet pressure curves and adjustable deadzones to the main tablet pressure reading
+- Add non-linear tablet pressure curves to each dynamic behavior
+- Add hue shifting and shifting to a specific color as dynamic behavior targets
+
+- Support major locales and actually reading current locale to select it
+- Line, Bezier, and other shapes created via brush stamps
+- Specialized pixel brushes including dithering and an arc tool
+- Scrollbars to pan much easier
+- Smooth drawing by adjusting towards trend line, and by 3-point spline
+- Alternative brush indicator option using a 50% transparent brush or the brush outline
+
+- Save the last viewed directory for adding brushes
+- Save the custom color palette in colors dialog
+- Change the text on the colors button so it's legible when near middle gray
+- Seamless texture drawing (wrap around to other side via lockbits)
