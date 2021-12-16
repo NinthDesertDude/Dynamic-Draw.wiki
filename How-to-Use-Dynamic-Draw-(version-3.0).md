@@ -7,7 +7,9 @@ After putting the DynamicDraw folder within the Effects folder of your Paint.NET
 ![Plugin Install Location](https://i.imgur.com/xJUovIl.png)
 
 ## Using the Plugin
-The white rectangle is your image, also called the canvas. The rectangle centered around the mouse is the brush indicator, which hints at the bounds of the brush. On the right side of the screen are the settings, which are separated into collapsible sections.  
+The white rectangle is your image, also called the canvas. The rectangle centered around the mouse is the brush indicator, which hints at the bounds of the brush. On the right side of the screen are the settings, which are separated into collapsible sections.
+
+Tablets are currently supported for Huion and Wacom using the WinTab API. At the moment, this includes only recognizing position and pressure, though there are plans to have tablet button shortcuts and the Windows Ink API.
 
 ![Plugin Layout](https://i.imgur.com/BsDlD7n.png)
 
@@ -91,6 +93,8 @@ Each section has its own settings.
 *2: Canvas Angle*: This is the orientation of the canvas. Tablet users may find it useful to rotate the canvas rather than make brush strokes at certain angles on their tablet.
 > **Tip:** Use Shift + Mouse Wheel to rotate.
 
+![canvas rotation example](https://i.imgur.com/7RUy78z.png)
+
 *3: Brushes*: This box shows the available brushes (a brush is a collection of settings). Click one to replace the current settings with that brush's settings. The Delete Brush button is only available when a non-default brush is selected.
 
 *4: Brush Images*: This box shows pictures of the current brush you use to draw with. Click a picture to make it your active drawing brush. If you hover the mouse over a brush, it will display its name if it's a built-in brush, otherwise it shows where the brush was loaded from.  
@@ -109,6 +113,8 @@ Each section has its own settings.
 - Normal mode: same as Paint.Net's Normal blend mode. It acts as usual.
 - Overwrite mode: same as Paint.Net's Overwrite blend mode. Brush strokes replace the transparency with the chosen transparency.
 
+![overwrite blend mode](https://i.imgur.com/6qQ6RRh.png)
+
 *9: Brush Transparency*: How transparent the brush stroke is. For example, at 255 transparency without any special blend modes, you won't see anything when you draw. At 0 transparency, the brush will be stamped at its normal opacity. At 128 transparency, it will appear half-transparent.
 > **Tip** You can hold Ctrl + A while moving the mouse wheel up and down to increase and decrease the transparency of the brush. Alternatively, Hold A and use [ to increase or ] to decrease it, and hold Ctrl to do it faster.
 
@@ -125,9 +131,13 @@ Each section has its own settings.
 *1: Minimum Draw Distance*: The mouse must move a certain number of pixels away from the last position that the brush was stamped at in order to stamp the brush again. This has the effect of making dotted trails as the mouse moves. When minimum draw distance is nonzero, a red circle will be displayed around the mouse with a size equal to the minimum draw distance, as a useful visual indicator. As soon as you cross the circle boundary, the brush will be stamped again.
 > **Tip:** With Brush Density set to 0, this setting lets you control exactly in pixels the amount of space between the centers of two brush stamps.
 
+![min draw distance example](https://i.imgur.com/gkir6T2.png)
+
 *2: Auto Manage Brush Density*: When true, the brush density slider will be disabled and automatically update based on the current brush size at any time. At brush size 1, if the brush density is auto-managed, the Jagged smoothing mode will be used to ensure a clean line when drawing (otherwise, it would be oddly transparent where the brush is stamped between pixels, due to sub-pixel rendering).
 
 *3: Brush Stroke Density*: Controls the amount of space between brush stamps, as a fraction of the brush's size. A density of 1 is the full brush width, 2 is half the brush width (so twice as dense), 3 is a third the brush width and so on. This allows lines to remain smooth when the mouse is moved quickly, though they may be angular. A brush density of 0 is special and means that as long as the mouse is moving, the brush will be stamped. This mode doesn't draw uniformly, so it may become dotty based on lag and mouse speed.
+
+![brush stroke density example](https://i.imgur.com/31UfMec.png)
 
 *4: Brush Smoothing*: This setting controls how anti-aliasing is applied to each brush stroke. When you click on the button, a list drops down with options to choose the anti-aliasing amount.
 - High: If the brush is resized or scaled while drawing, it uses a slow cubic filter that produces smoothed results.
@@ -140,97 +150,100 @@ Each section has its own settings.
 - At Points: Draws the brush stroke at offset locations from itself. The points will be overlayed on the canvas for easier use. You must use the Set Origin tool with multipoint symmetry on to set these points.
 - Radial: Draws the brush stroke at radial offsets from the origin point, like wheel spokes.
 
+![symmetry example](https://i.imgur.com/36bnoEe.png)
+
 *6: Rotate With Mouse*: When this checkbox is active, the current brush will be rotated to follow the motion of the mouse. It's assumed that if the image looks like it points somewhere that it must point to the right for this to work properly. If the image doesn't point to the right, change the brush rotation under the Basics section until it does.
 
-*7: Lock Alpha*: When this checkbox is active, the alpha channel is locked so it cannot change. This can be useful when you only want to change the colors in the image without affecting the transparency, like when you have black text on a transparent background and you want to color it.  
+![rotate with mouse example](https://i.imgur.com/NOqGVxl.png)
 
-## Jitter Tab
+*7: Lock Alpha*: When this checkbox is active, the alpha channel is locked so it cannot change. This can be useful when you only want to change the colors in the image without affecting the transparency, like when you have black text on a transparent background and you want to color it.
 
+![lock alpha example](https://i.imgur.com/Tbeeyi4.png)
+
+## Jitter Section
 Every time the mouse moves as you draw, a number between 0 and the displayed value for one of these settings is generated. That number is used to change the default setting. This has the effect of visually 'jittering' the brush as you draw.
 
-*Random Min Size*: As you draw, the size of your brush is randomly reduced by the number generated from 0 to the shown value.  
-![Random Min Size](http://i.imgur.com/XUB0Qp9.png)
+![Jitter - Basics section](https://i.imgur.com/z2anANf.png)
 
-*Random Max Size*: As you draw, the size of your brush is randomly increased by the number generated from 0 to the shown value.  
-![Random Max Size](http://i.imgur.com/ieH97uS.png)
+*1: Random Min Size*: As you draw, the size of your brush is randomly reduced by up to this much.
 
-*Random Rot to Left*: As you draw, the brush is randomly tilted counter-clockwise by an amount of degrees equal to the number generated from 0 to the shown value.  
-![Random Left Rotation](http://i.imgur.com/WrxWggM.png)
+*2: Random Max Size*: As you draw, the size of your brush is randomly increased by up to this much.
 
-*Random Rot to Right*: As you draw, the brush is randomly tilted clockwise by an amount of degrees equal to the number generated from 0 to the shown value.  
-![Random Right Rotation](http://i.imgur.com/4G4YfSH.png)
+*3: Random Rot to Left*: As you draw, the brush is randomly tilted counter-clockwise by up to this many degrees.
 
-*Random Min Alpha*: As you draw, the brush is randomly made more transparent by the % equal to the number generated from 0 to the shown value.  
-![Random Min Alpha](http://i.imgur.com/5nhtRke.png)
+*4: Random Rot to Right*: As you draw, the brush is randomly tilted clockwise by up to this many degrees.
 
-*Random Max Alpha*: As you draw, the brush is randomly made more opaque by the % equal to the number generated from 0 to the shown value.  
-![Random Max Alpha](http://i.imgur.com/oalYn7E.png)
+![random angle example](https://i.imgur.com/NSJeHMU.png)
 
-*Horizontal Spray*: As you draw, the brush is horizontally translated by some % of pixels equal to the number generated from 0 to the shown value. It acts like a horizontal spray can.  
-![Horizontal Spray](http://i.imgur.com/IDmesvk.png)
+*5: Random Min Alpha*: As you draw, the brush is randomly up to this much more transparent.
 
-*Vertical Spray*: As you draw, the brush is vertically translated by some % of pixels equal to the number generated from 0 to the shown value. It acts like a vertical spray can.  
-![Vertical Spray](http://i.imgur.com/drdPZEG.png)
+*6: Horizontal Spray*: As you draw, the brush is moved horizontally left or right up to % amount of the canvas size. Note that on a rotated canvas, 100% may reach past or fail to reach the edges of the canvas.
 
-## Color Tab
-These options work like the options in the Jitter tab, but deal with the color of the brush. These options have no effect if Colorize Brush is off.
+*7: Vertical Spray*: As you draw, the brush is moved vertically up and down up to % amount of the canvas size. Note that on a rotated canvas, 100% may reach past or fail to reach the edges of the canvas.
 
-*Random Min Red*: As you draw, the amount of redness in the image is randomly decreased by the number generated from 0 to the shown value.  
-![Random Min Red](http://i.imgur.com/WLVqh24.png)
+![random spray example](https://i.imgur.com/Jukaqdc.png)
 
-*Random Max Red*: As you draw, the amount of redness in the image is randomly increased by the number generated from 0 to the shown value.  
-![Random Max Red](http://i.imgur.com/dBCPtQA.png)
+## Jitter - Color Section
+These options work like the options in the Jitter - Basics section, but deal with the color of the brush. These options are unavailable when colorize brush is off, or when using the erase tool.
 
-*Random Min Green*: As you draw, the amount of greenness in the image is randomly decreased by the number generated from 0 to the shown value.  
-![Random Min Green](http://i.imgur.com/nDjR8Gc.png)
+![Jitter Color Section](https://i.imgur.com/FgDOAJ6.png)
 
-*Random Max Green*: As you draw, the amount of greenness in the image is randomly increased by the number generated from 0 to the shown value.  
-![Random Max Green](http://i.imgur.com/GNidEIg.png)
+*1: Red Jitter*: As you draw, the redness in brush stamps of the image is randomly decreased (first slider) and increased (second slider) by this much.
 
-*Random Min Blue*: As you draw, the amount of blueness in the image is randomly decreased by the number generated from 0 to the shown value.  
-![Random Min Blue](http://i.imgur.com/uwCKX6u.png)
+*2: Green Jitter*: As you draw, the greenness in brush stamps of the image is randomly decreased (first slider) and increased (second slider) by this much.
 
-*Random Max Blue*: As you draw, the amount of blueness in the image is randomly increased by the number generated from 0 to the shown value.  
-![Random Max Blue](http://i.imgur.com/fez0jMB.png)
+*3: Blue Jitter*: As you draw, the blueness in brush stamps of the image is randomly decreased (first slider) and increased (second slider) by this much.
 
-## Other Tab
-*Size Shift*: Every time the mouse moves as you draw, the size of the brush is increased or decreased by the chosen amount. When the size of the brush is as large as allowed, it begins to shrink, and vice versa.  
-![Size Shift](http://i.imgur.com/fo588e0.png)
+*4: Hue Jitter*: As you draw, the hue in brush stamps of the image is randomly decreased (first slider) and increased (second slider) by this much. This step is performed after RGB jitter.
+> **Tip:** Hue jitter does not "wrap around" the spectrum, so if you have a red brush (hue of zero) and raise the first slider, you will see no change.
 
-*Rotation Shift*: Every time the mouse moves as you draw, the brush tilts by the chosen amount. It tilts clockwise if the amount is positive, or counter-clockwise instead. It can tilt indefinitely in one direction.  
-![Rotation Shift](http://i.imgur.com/55yctlM.png)
+*5: Saturation Jitter*: As you draw, the saturation in brush stamps of the image is randomly grayer (first slider) and more vibrant (second slider) by this much. This step is performed after RGB jitter.
 
-*Alpha Shift*: Every time the mouse moves as you draw, the transparency of the brush increases or decreases by the chosen amount. If it becomes fully transparent, it begins to become opaque again, and vice versa. "Alpha" is another name for transparency.  
-![Alpha Shift](http://i.imgur.com/Wwcm0od.png)
+*6: Value Jitter*: As you draw, the brightness in brush stamps of the image is randomly darker (first slider) and brighter (second slider) by this much. This step is performed after RGB jitter.
 
-*Minimum Draw Distance*: The mouse must move a certain number of pixels away from the last position that the brush was applied at in order to apply the brush again. This has the effect of making dotted trails as the mouse moves.  
-![Minimum Draw Distance](http://i.imgur.com/hrrwwtu.png)
+## Shift - Basics Section
+Whenever the brush is stamped to the canvas, these values update by increasing or decreasing by a set amount.
 
-*Rotate With Mouse*: When this checkbox is active, the current brush will be rotated to follow the motion of the mouse. It's assumed that if the image looks like it points somewhere that it must point to the right for this to work properly. If the image doesn't point to the right, change the brush rotation under the Controls tab until it does.  
-![Rotate With Mouse](http://i.imgur.com/d1A0ckj.png)
+![Shift Section](https://i.imgur.com/6KWA2AT.png)
 
-*Lock Alpha*: When this checkbox is active, all changes in transparency are discarded when you finish a brush stroke by releasing the left mouse button. This can be useful when you only want to change the colors in the image without affecting the transparency, like when you have black text on a transparent background and you want to color it.  
-![Lock Alpha](http://i.imgur.com/5VMo2qv.png)
+*1: Size Shift*: The size of the brush increases or decreases by the chosen amount as you draw. When it's as large as allowed, it begins to shrink, and vice versa.
 
-*Symmetry*: You can set symmetrical drawing on so that as you draw, your drawings are mirrored horizontally, vertically, or radially. It makes drawing symmetrical objects, like butterflies, much easier.  
-![Symmetry](http://i.imgur.com/lfirHk1.png)
+*2: Rotation Shift*: The brush tilts by the chosen amount as you draw. It tilts clockwise if the amount is positive, or counter-clockwise instead. It can tilt indefinitely in one direction.
 
-*Clear Custom Brushes*: Clicking this button will discard all brushes that you have added. If you use the option to automatically add images from select locations when the plugin starts, it will not change that setting.  
-![Clear Custom Brushes](http://i.imgur.com/nujiW58.png)
+*3: Alpha Shift*: The transparency of the brush changes increases or decreases by the chosen amount as you draw. If it becomes fully transparent, it begins to become opaque again, and vice versa. ("Alpha" is another name for transparency.)
 
-*Clear Settings*: Clicking this button will discard all settings saved between uses of the plugin and revert them to their original values. Use this if you make a change in the settings and can't find it, or if you want to start over.  
-![Clear Settings](http://i.imgur.com/Z5kBKvX.png)
+## Tablet - Assign Pressure Section
+The main advantage of a tablet is pressure sensitivity. This section allows you to decide how attributes change based on that pressure. The "deadzone" is set to 10% and 90% to avoid picking up really light brush strokes and discourage pressing too hard on the tablet. That means only the range of pressure from 11 to 89% is used by these controls.
 
-*Brush Smoothing*: This setting controls how anti-aliasing is applied to each brush stroke. When you click on the button, a list drops down with options to choose the anti-aliasing amount. Higher amounts increase the amount of blur around the edges (also called anti-aliasing) to prevent a jagged appearance. The *jagged* option uses no anti-aliasing, so edges may appear jagged if the brush has sharp edges.  
-![Brush Smoothing](http://i.imgur.com/W1G8SPn.png)
+![Tablet - Assign Pressure Section](https://i.imgur.com/bEucpHP.png)
 
-*Custom Brush Locations*: Clicking this button opens a dialog box that allows you to define locations to look for brushes when the plugin loads. All images specified will be loaded if possible, and images from each directory will be loaded if possible. Loading large amounts of images can lead to lag when the plugin is opened.  
-![Custom Brush Locations](http://i.imgur.com/xPglGMw.png)
+The amount (1) is the value used by the influence method to change the attribute. The influence method (2) is a dropdown that determines how the amount will affect the attribute. For example, "Add as number" with an amount of 10 for Brush Size will increase it by 10 at full pressure or 5 at half pressure. The amounts shown in (3) both use the same influence method.
 
-*Preferences Dialog*: This is the dialog that opens when the *Custom Brush Locations* button is clicked. It has a textbox where you can type in brush locations. Alternatively, you can click 'Add Folder' to add a directory to search through for images when the plugin loads. All images found will be added to the list of brushes if possible.
+How the associated number will influence the setting for full pressure on a drawing tablet. Partial pressure will also influence the setting to a proportionally smaller degree (on a linear curve). The settings for it follow:
+- Not in use: Tablet pressure doesn't affect anything.
 
-*Load Default Brushes?*: In the preferences dialog, if this is checked, the plugin will load default brushes when it begins. If no custom brushes are loaded and default brushes are not loaded, the circle brush will be loaded anyway.  
-![Preferences](http://i.imgur.com/4hhS5Nv.png)
+- Add as number: At full pressure, the setting equals itself plus this number.
+
+- Add as percent of max: At full value, the setting equals itself plus this percent of the max possible value it can have, e.g. if the setting is 50 out of 200 and the percent is 30%, at full pressure the setting would be 110.
+
+- Add as percent of self: At full pressure, the setting equals itself plus this percent of itself, e.g. 30% when the setting is 50 would make the setting 65.
+
+- Match the number: At full pressure, the setting equals this number.
+
+- Match the percent of max: At full pressure, the setting equals this percent of the max possible value it can have, e.g. 30% of 200 at full pressure would make the setting 60.
+
+## Settings - Brush Section
+
+![Settings Brush Section](https://i.imgur.com/ZOu26YS.png)
+
+*1: Brush Image Locations*: Clicking this button opens the preferences dialog that allows you to define locations to look for brushes when the plugin loads. All images will be loaded if possible, and images from each directory will be loaded if possible. Loading large amounts of images can lead to lag when the plugin is opened.
+
+*2: Clear Current Brush*: Resets all setting changes to the brush's defaults. For example, if you select a brush called Pencil and change the brush size, this will change it back to the brush. It's equivalent to clicking the brush in the brushes box.
+
+*3: Delete Brush*: This is available only when a custom brush is selected. Clicking this button will delete the brush.
+> **Tip:** Your settings aren't changed when deleting a brush, making it easy to create a similar brush if it was deleted by accident.
+
+*4: Save New Brush*: Creates a new custom brush with the given name. All the current settings become the settings of that brush, and it will be added to the bottom of the brushes box. When you select it in the future, your settings will change to match that brush's settings.
 
 ## Undo, Redo, Ok, Cancel
 ![undo, redo, ok, cancel](https://i.imgur.com/qWbUKIa.png)
@@ -240,3 +253,20 @@ These options work like the options in the Jitter tab, but deal with the color o
 
 *Ok and Cancel*: Once you're done with the plugin, click the Ok button to apply all changes from the plugin and close it. Click cancel to discard those changes instead. You can also press enter to apply the plugin, or escape to cancel it. All settings are saved between uses of the plugin when changes are saved.
 > **Tip:** Pressing enter or escape after making changes when the button is not focused will prompt if you want to return or not.
+
+## Preferences dialog
+This is the dialog that opens when the *Brush Image Locations* button is clicked. It has a textbox where you can type in image locations. Alternatively, you can click 'Add Folder' to add a directory to search through for images when the plugin loads. All images found will be added to the list of brushes if possible.
+
+[Preferences dialog](https://i.imgur.com/V71S4WG.png)
+
+*1: Custom brush images textbox*: You can type the full path to images and directories here rather than using the add folder or add files buttons. It's ideal when pasting a list of locations.
+
+*2: Add folder*: This opens a dialog that lets you pick a folder to load all images from. Only images directly within the folder will be loaded, not sub-directories.
+
+*3: Add files*: This opens a dialog that lets you pick any number of files to load.
+
+*4: Load Default Brush Images?*: When checked, the default brushes will be loaded. When unchecked, only the default circle will be loaded. Custom brush images you define will still be loaded regardless.
+
+*5: Save*: Saves and immediately reloads the available brush images.
+
+*6: Cancel*: Discards all changes to the brush image directories.
