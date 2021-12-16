@@ -1,27 +1,43 @@
 ## Future Features and Considerations
 - Tutorials, support more locales
 - Scrollbars for panning
-- Save settings per-brush, persist settings between sessions, save/load/delete setting presets
 - Smooth drawing (track last mouse position, refresh it on zoom or pan, and lerp()).
-- Show rotation on the square with a triangle indicating which direction is up OR get and draw the brush outline, which could be intensive
-- Overhaul the jitter tab to use dynamic behaviors which execute while drawing or when you start a stroke. A behavior sets, jitters or shifts an attribute (red, green, blue, hue, saturation, value, alpha, rotation, size, x pos, y pos, position with mouse, position with mouse +90 deg) with a constant or value (based on distance from stroke start, speed, direction, tablet pressure). Position with mouse is parallel to mouse direction and perpendicular to position with mouse +90 degrees. Jitter and shifting an attribute is only available while drawing. Shifting also has an interpolation type [linear, quadratic, cubic], start/end range specified as a percent, and an end behavior when the value reaches min/max range, in which hue and rotation loop and everything else reverses.
-- Blend modes (including overwrite mode)
+- Draw a transparent version of the brush or draw the brush outline instead of a rectangle
+- Add more blend modes
+- Add "on brush stroke" for dynamic behavior triggers
+- Add distance from stroke start, speed, direction, time, and interval time as for dynamic behavior strength
+- Add tablet pressure curves and adjustable deadzones to the main tablet pressure reading
+- Add non-linear tablet pressure curves to each dynamic behavior
+- Add hue shifting and shifting to a specific color as dynamic behavior targets
+- Blend modes besides just overwrite mode
 - Save the last viewed directory for adding brushes
 - Save the custom color palette in colors dialog
-- Some way to set the rotation origin, which is currently the center of the image.
 - While a drawing is in progress, store it on a separate layer. This opens avenues for improving undo/redo, applying blending and overwriting, and so on.
-- Consider setting presets and a button to reset to default.
-- GPU acceleration
-
-## Refactoring
-- Look for TODO stuff left over and do it.
-- Move all the fancy customized code out of the Designer file and into an
-appropriate model.
 
 ## Change Log
+### Version 3.0
+- _new_ Tablet pressure sensitivity for Huion/Wacom via WinTab
+- _new_ Manage custom brushes
+- _new_ Canvas rotation
+- _new_ Added a toolbar to switch tools more easily. Color picker now switches to last tool after use
+- _new_ Added the eraser and set symmetry origin tools
+- _new_ Added multi-point symmetry origin
+- _new_ Checkbox to change brush density based on brush size automatically
+- _new_ Added visual guides for symmetry modes, for setting symmetry origin, and for using min draw distance
+- _tweak_ Made window resizeable, moved tooltips, expanding buttons replace tabs, moved undo/redo/ok/cancel
+- _tweak_ Added prompt for exit on keypress of escape/enter if button is unfocused
+- _tweak_ Adding brushes with the add brushes button adds them permanently instead of temporarily
+- _tweak_ Brush images are reloaded after the brush image directories options are changed
+- _tweak_ Zoom keyboard shortcut goes in/out by 2x or 0.5x for better zooming, and zooms to mouse
+- _tweak_ Panning does not constrain to the edges of the image
+- _tweak_ Alpha slider now goes to 255
+- _tweak_ Invalid colorize options are hidden or disabled when colorized brush is off
+- _tweak_ Canvas is drawn more smoothly when zoomed out
+- _bugfix_ Corrected lock alpha and undo/redo transparency errors
+- _bugfix_ The canvas no longer flickers when zooming
+
 ### Version 2.3
-- _bugfix_ Canvas DPI issue fixed where the background image size shown wasn't constrained to the canvas proportions
-- _bugfix_ Updated to work with the next release of paint.net 4.3
+- _bugfix_ Fixed Canvas DPI issue where background image size shown wasn't constrained to canvas proportions
 
 ### Version 2.0
 - _new_ Added options to jitter hue, saturation, and value
@@ -78,9 +94,8 @@ appropriate model.
 - To add new embedded brushes, add to Resources.Designer.cs and add to the
 list in the form's code-behind constructor method.  
 - To add new controls, add to the form designer. Then, set up MouseEnter for
-tooltip and ValueChanged for trackbars. Trackbars with text labels will need
-to update the text in ValueChanged. All text and tooltips should be registered
+tooltip and ValueChanged for trackbars. Verify tab index flow for all controls. Trackbars with text labels will need to update the text in ValueChanged. All text and tooltips should be registered
 through the Localization resources file.  
 - To add a new persistent setting, add to PersistentSettings class and its
 constructors. In form's code-behind, add to InitInitialToken(),
-InitTokenFromDialog(), and InitDialogFromToken().  
+InitTokenFromDialog(), and InitDialogFromToken().
