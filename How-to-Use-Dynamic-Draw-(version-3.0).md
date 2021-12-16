@@ -257,7 +257,7 @@ How the associated number will influence the setting for full pressure on a draw
 ## Preferences dialog
 This is the dialog that opens when the *Brush Image Locations* button is clicked. It has a textbox where you can type in image locations. Alternatively, you can click 'Add Folder' to add a directory to search through for images when the plugin loads. All images found will be added to the list of brushes if possible.
 
-[Preferences dialog](https://i.imgur.com/V71S4WG.png)
+![Preferences dialog](https://i.imgur.com/V71S4WG.png)
 
 *1: Custom brush images textbox*: You can type the full path to images and directories here rather than using the add folder or add files buttons. It's ideal when pasting a list of locations.
 
