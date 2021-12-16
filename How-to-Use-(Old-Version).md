@@ -1,5 +1,9 @@
+[Get Dynamic Draw 2.3 here](https://drive.google.com/file/d/1HRc7n9BZ-NCrWktwTECnBUTejxskBYn0/view?usp=sharing) (this is the older version for people using legacy Paint.Net versions).
+
 # Overview
-Brush factory is a drawing plugin that lets you draw using custom images with dynamic behavior that changes the settings of the brush as you draw. It's useful for making effects like sparks or rain, textures, and redundant objects like grass.
+> **Note:** These notes describe the old version of Dynamic Draw. [See the updated documentation here](https://github.com/NinthDesertDude/Dynamic-Draw/wiki/How-to-Use-Dynamic-Draw).
+
+Dynamic Draw is a drawing plugin that lets you draw using custom images with dynamic behavior that changes the settings of the brush as you draw. It's useful for making effects like sparks or rain, textures, and redundant objects like grass.
 
 ## Install Location
 After putting the *BrushFactory.dll* file in the Effects folder of your Paint.NET installation, you will see it appear under the Effects → Tools menu.  
