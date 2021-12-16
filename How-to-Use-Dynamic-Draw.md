@@ -1,5 +1,12 @@
+![Dynamic draw](https://i.imgur.com/cmp0Cqr.png)
+
 # Overview
-Dynamic Draw is a plugin that can be installed alongside Paint.Net that enables much more in-depth illustration as well as tablet drawing. It's useful for making effects like hearts or rain, textures, and repetitive textures like grass.
+Dynamic Draw is a plugin that can be installed alongside Paint.Net that enables much more in-depth illustration as well as tablet drawing. It's useful for making effects like hearts or rain, textures, and repetitive textures like grass. Major features:
+- Custom brushes and brush images
+- Dynamic behaviors
+- Channel locks and blend modes
+- Symmetry drawing
+- Tablet support and canvas rotation
 
 ## Install Location
 After putting the DynamicDraw folder within the Effects folder of your Paint.NET installation, you will see it appear under the Effects → Tools menu.  
