@@ -20,8 +20,14 @@
 - _bugfix_ Corrected lock alpha and undo/redo transparency errors
 - _bugfix_ The canvas no longer flickers when zooming
 
-### Version 2.3
+### Version 2.0.3
 - _bugfix_ Fixed Canvas DPI issue where background image size shown wasn't constrained to canvas proportions
+
+### Version 2.0.2
+- _bugfix_ The BrushFactorySettings.xml file will be created if possible, instead of displaying an error message
+
+### Version 2.0.1
+- _bugfix_ Crash fix for unknown settings path
 
 ### Version 2.0
 - _new_ Added options to jitter hue, saturation, and value
