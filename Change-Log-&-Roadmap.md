@@ -87,26 +87,73 @@ The _feasible_ high-priority considerations largely center around more dynamic b
 
 - Support tablets alternatively through the Windows Ink API, and add tablet button shortcut handling
 - While a drawing is in progress, store it on a separate layer. This opens avenues for most blend modes and improving undo/redo
-- Improved color selection, including both primary and secondary
+- Improved color selection, including both primary/secondary and color palettes / wheel
+- All brush images currently copy to a temp directory on load. Recreate only when the brushes un-virtualize.
+- Replace the right-click canvas menu with a high value customizable one that has recent colors / brushes / brush images
 
-## Future Roadmap
-These items can be completed at any time as convenient along the way to the major items.
+## Roadmap - Should be done
+Here are the items that should be done because, while they aren't bugs, the plugin doesn't feel as complete without these:
 
+- read whether dark mode is enabled in paint.net and adjust accordingly
+- brush names in the brushes box should use ellipsis cutoff with a tooltip
+- right-click menu on the canvas should show a checkmark next to the current selection, if the UX design doesn't change
+- a button to update the brush definition should be made
+
+## Roadmap - Future ideas
+These items can be completed at any time as convenient along the way to the major items. Some of them may happen, while others might not.
+
+**Dynamism**
 - Add multi-image brushes. This work requires associated dynamic behaviors to be meaningful
 - Add "on brush stroke" for dynamic behavior triggers
-- Add distance from stroke start, speed, direction, time, and interval time as for dynamic behavior strength
+- Add distance from stroke start, speed, direction, time, and interval time for dynamic behavior strength
 - Add tablet pressure curves and adjustable deadzones to the main tablet pressure reading
 - Add non-linear tablet pressure curves to each dynamic behavior
 - Add hue shifting and shifting to a specific color as dynamic behavior targets
 
-- Support major locales and actually reading current locale to select it
+**New concepts**
 - Line, Bezier, and other shapes created via brush stamps
 - Specialized pixel brushes including dithering and an arc tool
-- Scrollbars to pan much easier
-- Smooth drawing by adjusting towards trend line, and by 3-point spline
-- Alternative brush indicator option using a 50% transparent brush or the brush outline
+- Snapping to grid (snap the brush indicator & turn off subpixel rendering) and snapping to angles
+- Smooth drawn position, mouse direction, or pressure sensitivity with the most recent X values
+- Lerp() pressure sensitivity influence per stamp in the short lines drawn due to brush density and min draw distance for-loops. Important to getting those nice 'tips' on the end of a brush stroke
+- Ability to select color+alpha instead of just color with the color picker
+- Add color influence jitter
+- Mix percent of canvas color at click point with brush color. Jitter & tab pressure options
+- Lose x% of canvas color as you keep drawing (to simulate a dry brush). Jitter & tab pressure options
+- RGB and HSV channel locks
 
+**Options**
+- Alternative brush indicator option using a 50% transparent brush or the brush outline
+- Ability to turn off any HUD element e.g. symmetry lines
+- Automatic pixel grid display at 600%, a custom zoom, or never
+- Always display clipboard image: off, "if present", and "if present with matching size"
+- When a brush image can't be found by filepath, remove it automatically from custom brush images
+- Keep color/alpha from last run vs. copy user's primary/secondary color and alpha every time the plugin runs. This could be superceded by a good color palette design
+- Turn off confirmation on exit/escape key press, or turn on confirmation for clicks too
+
+**Usability**
 - Save the last viewed directory for adding brushes
 - Save the custom color palette in colors dialog
 - Change the text on the colors button so it's legible when near middle gray
-- Seamless texture drawing (wrap around to other side via lockbits)
+- Scrollbars to pan more easily
+- Replace the right-click context menu on canvas with a dedicated button
+- right-click or double-click sliders to set exact values, or do it when using controls (like Blender)
+- Spacebar menu to execute commands (anything that could be a shortcut target)
+- Custom shortcuts, and allowing tablet buttons or mouse wheel to be included as triggers
+- Show the brush indicator when setting points in multi-point symmetry
+- Undo/redo stack limit up to X images
+- Simulate mouse click and positioning with tablet?
+- Track errors and keep them in a readable log accessible by a small button
+- Define brushes that don't change current brush image and/or color/alpha, rotation when selected
+- Set a bool for active editing when the plugin starts, unset it on close, and if it's ever true when the plugin starts, assume an unexpected crash. Prompt the user if they want to save the auto-recovered image (last in undo stack from earlier).
+- Import/export settings and brushes
+- Try to automatically load a brush from filepath if it's not loaded, when selecting a brush that uses it
+- Consider a way to rapidly create temporary brush images from the canvas (reintroduce temp brush handling, which definitely copies to a temp directory and sets filepath to it)
+- Sort brushes into folders for quicker traversal. Best idea is put the options in a right-click context menu or dock them in a listview, or float the listview on mouse enter/focus. Having collapsing names in-line isn't so good.
+- if rotate with mouse is on, the initial click only creates something when you move the brush far enough to stamp again, then both are done at once using mouse direction, else on left click release if you didn't move the mouse far enough to do that, it draws a single stamp without mouse direction influence
+- a toolbar at the top, above the tooltips. For all canvas options, color palette and wheel popout buttons, tools, and a good place for a settings gear icon and error list icon
+
+**Miscellaneous**
+- Support major locales and actually reading current locale to select it
+- Numeric shortcut type that snaps to the nearest in a list of numbers if not aligned, else the next (up or down) in the list, and wraps or stops at the end. Would improve versatility with custom brush shortcuts
+- Command to reset brush size to physical image size
