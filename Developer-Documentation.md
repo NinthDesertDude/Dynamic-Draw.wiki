@@ -1,5 +1,6 @@
 ## Onboarding
 Pull requests and improvements are much appreciated! Luckily, onboarding should be pretty simple. Fork this repository, download the code using `git fetch` with the URL, and make sure you always run visual studio in administrator mode because builds will need to move files to the paint.net folder on the C:/ drive which is usually blocked when not in admin mode.
+> **Note**: If you installed paint.net to a special location, you'll have to change the output path in the build steps for yourself, or copy the output files manually over. If you don't want to do it manually, you're stuck editing it every time you work with Dynamic Draw -- just be sure not to check in the edit (alternatively, leave the build steps intact and just make a .bat file for youself that you can double-click to run that copies the files over).
 
 To debug, make sure paint.net is running with the exact same build of the program. Then select `Debug -> Attach to Process` and select paintdotnet.exe. It will load symbols. Your breakpoints should be shown as solid afterwards; if not, do this again with the attach type as "Managed (.Net Core, .Net 5+)".
 
