@@ -92,7 +92,7 @@ Each section has its own settings.
 
 ## Basics Section
 
-![Basics section](https://i.imgur.com/1sna560.png)
+![Basics section](https://i.imgur.com/slYDPtM.png)
 
 *1: Canvas Zoom*: This is how far zoomed in the current image is. 100% is normal. Larger values mean you've zoomed in much closer to the image and smaller values mean you've zoomed away.
 > **Tip:** Use Ctrl + Mouse Wheel, or Ctrl with the plus and minus keys (not numpad) to zoom in and out.
@@ -109,31 +109,34 @@ Each section has its own settings.
 
 *5: Add Brush Images*: Clicking this button opens a dialog box that lets you browse your computer for images to add as brushes. Images added will appear later when opening the plugin (and can be removed from Custom Brush Locations). When images are added, they appear at the bottom of the list. It supports the very common formats, including limited support for photoshop brushes (.abr).
 
-*6: Colorize Brush*: To use the colors in a brush image instead of replacing it with the active color, turn off colorize brush. Example below.
-> **Note:** Color-related options will be disabled or hidden while this is off. Transparency options will still be present.
+*6: No Mixing*: To use the colors in a brush image instead of replacing it with the active color, turn off no mixing. When no mixing is off, you can decide how much of the active color to mix into the brush image. Example below.
 
-![Colorize brush off](https://i.imgur.com/c2svRkX.png)
+![No mixing off](https://i.imgur.com/c2svRkX.png)
 
 *7: Brush Color*: Clicking this button opens a dialog box that lets you choose the color to use for the brush.
 
-*8: Blending Mode*: This dropdown lets you change the blending mode used by the brush tool when drawing.
+*8: Mix Colors*: Only shown when No Mixing is off, this is the amount of the active color to blend into the image. 0% will just use the actual brush image itself. 100% will replace whatever HSV channels are selected (and is the same as No Mixing if all the H, S, and V checkboxes are active). Values between will fade smoothly from the brush image to the active color in the channels chosen.
+
+*9: Hue, Sat, Val*: Only shown when No Mixing is off, these checkboxes determine which channels are affected by the active color. They stand for hue, saturation, and value. You can think of these as the color, the grayness of that color, and its brightness (all the way to white and black).
+
+*10: Blending Mode*: This dropdown lets you change the blending mode used by the brush tool when drawing.
 - Normal mode: same as Paint.Net's Normal blend mode. It acts as usual.
 - Overwrite mode: same as Paint.Net's Overwrite blend mode. Brush strokes replace the transparency with the chosen transparency.
 
 ![overwrite blend mode](https://i.imgur.com/6qQ6RRh.png)
 
-*9: Brush Transparency*: How transparent the brush stroke is. For example, at 255 transparency without any special blend modes, you won't see anything when you draw. At 0 transparency, the brush will be stamped at its normal opacity. At 128 transparency, it will appear half-transparent.
+*11: Brush Transparency*: How transparent the brush stroke is. For example, at 255 transparency without any special blend modes, you won't see anything when you draw. At 0 transparency, the brush will be stamped at its normal opacity. At 128 transparency, it will appear half-transparent.
 > **Tip** You can hold Ctrl + A while moving the mouse wheel up and down to increase and decrease the transparency of the brush. Alternatively, Hold A and use [ to increase or ] to decrease it, and hold Ctrl to do it faster.
 
-*10: Brush Rotation*: This is the tilt of the brush, which goes from -180 to 180 degrees. Negative tilt rotates the image counter-clockwise and positive tilt rotates it clockwise.
+*12: Brush Rotation*: This is the tilt of the brush, which goes from -180 to 180 degrees. Negative tilt rotates the image counter-clockwise and positive tilt rotates it clockwise.
 > **Tip** You can hold Ctrl + R while moving the mouse wheel up and down to tilt the brush counter-clockwise and clockwise; respectively. Alternatively, Hold R and use [ to increase or ] to decrease it, and hold Ctrl to do it faster.
 
-*11: Brush Size*: This determines how large the brush is (in pixels). You can see this by hovering the mouse over the canvas and looking at how large the rectangle is.
+*13: Brush Size*: This determines how large the brush is (in pixels). You can see this by hovering the mouse over the canvas and looking at how large the rectangle is.
 > **Tip** You can hold Ctrl + S while moving the mouse wheel up and down to increase and decrease the brush size; respectively. Alternatively, use [ to increase or ] to decrease it, and hold Ctrl to do it faster.
 
 ## Special Settings Section
 
-![Special settings section](https://i.imgur.com/c63TYql.png)
+![Special settings section](https://i.imgur.com/qLnlPn9.png)
 
 *1: Minimum Draw Distance*: The mouse must move a certain number of pixels away from the last position that the brush was stamped at in order to stamp the brush again. This has the effect of making dotted trails as the mouse moves. When minimum draw distance is nonzero, a red circle will be displayed around the mouse with a size equal to the minimum draw distance, as a useful visual indicator. As soon as you cross the circle boundary, the brush will be stamped again.
 > **Tip:** With Brush Density set to 0, this setting lets you control exactly in pixels the amount of space between the centers of two brush stamps.
@@ -159,11 +162,15 @@ Each section has its own settings.
 
 ![symmetry example](https://i.imgur.com/36bnoEe.png)
 
-*6: Rotate With Mouse*: When this checkbox is active, the current brush will be rotated to follow the motion of the mouse. It's assumed that if the image looks like it points somewhere that it must point to the right for this to work properly. If the image doesn't point to the right, change the brush rotation under the Basics section until it does.
+*6: Seamless Drawing*: When this checkbox is active, every part of a brush stroke that goes partially beyond the edge of the canvas gets copied to the other side. The effect is that if you tiled the image horizontally and/or vertically (meaning, put copies of it edge-to-edge), you wouldn't see any seam. This is useful with textures, wallpaper designs, etc. Here's an example showing the drawing (left) and how it's naturally seamless (right)
+
+![seamless drawing](https://i.imgur.com/6PDxlO4.png)
+
+*7: Rotate With Mouse*: When this checkbox is active, the current brush will be rotated to follow the motion of the mouse. It's assumed that if the image looks like it points somewhere that it must point to the right for this to work properly. If the image doesn't point to the right, change the brush rotation under the Basics section until it does.
 
 ![rotate with mouse example](https://i.imgur.com/NOqGVxl.png)
 
-*7: Lock Alpha*: When this checkbox is active, the alpha channel is locked so it cannot change. This can be useful when you only want to change the colors in the image without affecting the transparency, like when you have black text on a transparent background and you want to color it.
+*8: Lock Alpha*: When this checkbox is active, the alpha channel is locked so it cannot change. This can be useful when you only want to change the colors in the image without affecting the transparency, like when you have black text on a transparent background and you want to color it.
 
 ![lock alpha example](https://i.imgur.com/Tbeeyi4.png)
 
