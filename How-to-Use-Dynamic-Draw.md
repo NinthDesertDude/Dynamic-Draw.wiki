@@ -162,7 +162,7 @@ Each section has its own settings.
 
 ![symmetry example](https://i.imgur.com/36bnoEe.png)
 
-*6: Seamless Drawing*: When this checkbox is active, every part of a brush stroke that goes partially beyond the edge of the canvas gets copied to the other side. The effect is that if you tiled the image horizontally and/or vertically (meaning, put copies of it edge-to-edge), you wouldn't see any seam. This is useful with textures, wallpaper designs, etc. Here's an example showing the drawing (left) and how it's naturally seamless (right)
+*6: Seamless Drawing*: When this checkbox is active, the parts of a brush stroke that would go beyond the edge of the canvas get copied to the other side. Seamlessness is only guaranteed when the parts drawn over the edge are smaller than the canvas dimensions. The effect is that if you tiled the image horizontally and/or vertically (meaning, put copies of it edge-to-edge), you wouldn't see any seam. This is useful with textures, wallpaper designs, etc. Here's an example showing the drawing (left) and how it's naturally seamless (right)
 
 ![seamless drawing](https://i.imgur.com/6PDxlO4.png)
 
