@@ -6,6 +6,8 @@
 - _new_ Added a toolbar to switch tools more easily. Color picker now switches to last tool after use
 - _new_ Added the eraser and set symmetry origin tools
 - _new_ Added multi-point symmetry origin
+- _new_ HSV mixing options for uncolorized brushes
+- _new_ Seamless drawing mode
 - _new_ Checkbox to change brush density based on brush size automatically
 - _new_ Added visual guides for symmetry modes, for setting symmetry origin, and for using min draw distance
 - _tweak_ Made window resizeable, moved tooltips, expanding buttons replace tabs, moved undo/redo/ok/cancel
@@ -16,7 +18,10 @@
 - _tweak_ Panning does not constrain to the edges of the image
 - _tweak_ Alpha slider now goes to 255
 - _tweak_ Invalid colorize options are hidden or disabled when colorized brush is off
-- _tweak_ Canvas is drawn more smoothly when zoomed out
+- _tweak_ Canvas is drawn more smoothly when zoomed out, with the half-pixel mode set
+- _tweak_ the brush color button's BackColor ignores alpha as it should
+- _tweak_ on first run, the user's transparency is also copied
+- _tweak_ the zoom point now clamps to canvas edges to prevent zooming off-screen, and re-centers if entirely off-screen
 - _bugfix_ Corrected lock alpha and undo/redo transparency errors
 - _bugfix_ The canvas no longer flickers when zooming
 
