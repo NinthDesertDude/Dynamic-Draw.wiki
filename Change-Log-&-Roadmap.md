@@ -104,7 +104,6 @@ The _feasible_ high-priority considerations largely center around more dynamic b
 Here are the items that should be done because, while they aren't bugs, the plugin doesn't feel as complete without these:
 
 - read whether dark mode is enabled in paint.net and adjust accordingly
-- brush names in the brushes box should use ellipsis cutoff with a tooltip
 - right-click menu on the canvas should show a checkmark next to the current selection, if the UX design doesn't change
 - a button to update the brush definition should be made
 
