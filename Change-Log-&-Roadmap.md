@@ -124,7 +124,6 @@ These items can be completed at any time as convenient along the way to the majo
 - Specialized pixel brushes including dithering and an arc tool
 - Snapping to grid (snap the brush indicator & turn off subpixel rendering) and snapping to angles
 - Smooth drawn position, mouse direction, or pressure sensitivity with the most recent X values
-- Lerp() pressure sensitivity influence per stamp in the short lines drawn due to brush density and min draw distance for-loops. Important to getting those nice 'tips' on the end of a brush stroke
 - Ability to select color+alpha instead of just color with the color picker
 - Add color influence jitter
 - Mix percent of canvas color at click point with brush color. Jitter & tab pressure options
@@ -149,7 +148,6 @@ These items can be completed at any time as convenient along the way to the majo
 - right-click or double-click sliders to set exact values, or do it when using controls (like Blender)
 - Spacebar menu to execute commands (anything that could be a shortcut target)
 - Custom shortcuts, and allowing tablet buttons or mouse wheel to be included as triggers
-- Show the brush indicator when setting points in multi-point symmetry
 - Undo/redo stack limit up to X images
 - Simulate mouse click and positioning with tablet?
 - Track errors and keep them in a readable log accessible by a small button
@@ -159,7 +157,6 @@ These items can be completed at any time as convenient along the way to the majo
 - Try to automatically load a brush from filepath if it's not loaded, when selecting a brush that uses it
 - Consider a way to rapidly create temporary brush images from the canvas (reintroduce temp brush handling, which definitely copies to a temp directory and sets filepath to it)
 - Sort brushes into folders for quicker traversal. Best idea is put the options in a right-click context menu or dock them in a listview, or float the listview on mouse enter/focus. Having collapsing names in-line isn't so good.
-- if rotate with mouse is on, the initial click only creates something when you move the brush far enough to stamp again, then both are done at once using mouse direction, else on left click release if you didn't move the mouse far enough to do that, it draws a single stamp without mouse direction influence
 - a toolbar at the top, above the tooltips. For all canvas options, color palette and wheel popout buttons, tools, and a good place for a settings gear icon and error list icon
 
 **Miscellaneous**
