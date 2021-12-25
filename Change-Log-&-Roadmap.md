@@ -1,5 +1,6 @@
 ## Change Log
 ### Version 3.0
+
 - _new_ Tablet pressure sensitivity for Huion/Wacom via WinTab
 - _new_ Manage custom brushes
 - _new_ Canvas rotation
@@ -10,6 +11,8 @@
 - _new_ Seamless drawing mode
 - _new_ Checkbox to change brush density based on brush size automatically
 - _new_ Added visual guides for symmetry modes, for setting symmetry origin, and for using min draw distance
+- _tweak_ Updated the brushes to increase Big Dots and make everything a red-to-black gradient for easier HSV mixing
+- _tweak_ Major performance increase for small brush drawing
 - _tweak_ Made window resizeable, moved tooltips, expanding buttons replace tabs, moved undo/redo/ok/cancel
 - _tweak_ Added prompt for exit on keypress of escape/enter if button is unfocused
 - _tweak_ Adding brushes with the add brushes button adds them permanently instead of temporarily
@@ -24,6 +27,7 @@
 - _tweak_ the zoom point now clamps to canvas edges to prevent zooming off-screen, and re-centers if entirely off-screen
 - _bugfix_ Corrected lock alpha and undo/redo transparency errors
 - _bugfix_ The canvas no longer flickers when zooming
+- _bugfix_ "Rotate with brush" draws on mouse up if the user never moved it far enough to stamp it
 
 ### Version 2.0.3
 - _bugfix_ Fixed Canvas DPI issue where background image size shown wasn't constrained to canvas proportions
