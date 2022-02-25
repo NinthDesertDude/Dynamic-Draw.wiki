@@ -16,7 +16,7 @@ After putting the DynamicDraw folder within the Effects folder of your Paint.NET
 ## Using the Plugin
 The white rectangle is your image, also called the canvas. The rectangle centered around the mouse is the brush indicator, which hints at the bounds of the brush. On the right side of the screen are the settings, which are separated into collapsible sections.
 
-Tablets are currently supported for Huion and Wacom using the WinTab API. At the moment, this includes only recognizing position and pressure, though there are plans to have tablet button shortcuts and the Windows Ink API.
+Tablets are currently supported for Huion and Wacom using the WinTab API. At the moment, this includes position, pressure, and tablet button shortcuts. There are plans to include the Windows Ink API.
 
 ![Plugin Layout](https://i.imgur.com/BsDlD7n.png)
 
