@@ -1,4 +1,8 @@
 ## Change Log
+### Version 3.1
+- _tweak_ Smoothing: Jagged now forces everything to be drawn with aliasing; pixels will be fully transparent or opaque/the chosen brush transparency
+- _tweak_ the default smoothing method has changed to Normal
+
 ### Version 3.0
 
 - _new_ Tablet pressure sensitivity for Huion/Wacom via WinTab
