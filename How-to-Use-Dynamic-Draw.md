@@ -152,8 +152,8 @@ Each section has its own settings.
 *4: Brush Smoothing*: This setting controls how anti-aliasing is applied to each brush stroke. When you click on the button, a list drops down with options to choose the anti-aliasing amount.
 - High: If the brush is resized or scaled while drawing, it uses a slow cubic filter that produces smoothed results.
 - Normal: If the brush is resized or scaled while drawing, it uses a fast linear filter that at small sizes may produce pixelated results.
-- Jagged: If the brush is resized or scaled while drawing, it uses a very fast nearest neighbor filter that will definitely be pixelated.
-> **Tip:** The jagged smoothing mode is the ideal mode for creating pixel art. Note that jagged mode will not remove smooth edges in the brush image.
+- Jagged: If the brush is resized or scaled while drawing, it uses a faster nearest neighbor filter and forces hard-edged pixelation.
+> **Tip:** The jagged smoothing mode is the ideal mode for creating pixel art. It will always guarantee hard edges in the brush image.
 
 *5: Symmetry Mode*: This enables symmetrical drawing around an origin point (which you can change with the Set Origin tool) which duplicates your drawings in a few different ways. While enabled, the symmetry origin guide will be overlayed on the canvas for easier use.
 - Horizontal, Vertical, Both: Draws the brush stroke across the horizontal or vertical line of the origin point, or both.
