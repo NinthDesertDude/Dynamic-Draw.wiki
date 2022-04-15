@@ -1,4 +1,17 @@
 ## Change Log
+### Version 3.2
+- _new_ Added brush opacity. Brush transparency is now called brush flow. They work together
+- _new_ All remaining paint.net blend modes added. They work with channel locks. Works in all modes except eraser tool
+- _new_ Added RGB and HSV channel locks. Works in all modes
+- _new_ Added a dither drawing mode under special settings. Works in all modes
+- _new_ A default square brush was added
+- _tweak_ Uses user's primary color and alpha every time the plugin loads
+- _tweak_ Recolor brush preset changed to use saturation and hue channel locks
+- _tweak_ Max draw distance seemed restrictive; increased to 500
+- _tweak_ Pressure is interpolated between applications of a brush stroke based on brush density. Smoother
+- _tweak_ Shortcuts updated for: brush flow, opacity, rotation, panning, tool shortcuts, zoom
+- _bugfix_ Erase mode now respects seamless drawing
+
 ### Version 3.1
 - _tweak_ Smoothing: Jagged now forces everything to be drawn with aliasing; pixels will be fully transparent or opaque/the chosen brush transparency
 - _tweak_ the default smoothing method has changed to Normal
@@ -96,10 +109,9 @@
 ## Roadmap
 There is no set roadmap at the moment. Supporting layers is the highest priority, but layer data can't be read and recreating layers is both exhausting and doomed since there's no sane way to save them. Defining selections is also highly useful, but that work loses half its importance without layers.
 
-The _feasible_ high-priority considerations largely center around more dynamic behaviors, better tablet integration, more blend modes, better color palette / color selection, multi-image brushes, a spacebar menu for typing in commands, and much better shortcut experiences (customizable, with a high value right-click menu)
+The _feasible_ high-priority considerations largely center around more dynamic behaviors, better tablet integration, better color palette / color selection, multi-image brushes, a spacebar menu for typing in commands, and much better shortcut experiences (customizable, with a high value right-click menu)
 
 - Support tablets alternatively through the Windows Ink API, and add tablet button shortcut handling
-- While a drawing is in progress, store it on a separate layer. This opens avenues for most blend modes and improving undo/redo
 - Improved color selection, including both primary/secondary and color palettes / wheel
 - All brush images currently copy to a temp directory on load. Recreate only when the brushes un-virtualize.
 - Replace the right-click canvas menu with a high value customizable one that has recent colors / brushes / brush images
@@ -125,13 +137,12 @@ These items can be completed at any time as convenient along the way to the majo
 **New concepts**
 - Line, Bezier, and other shapes created via brush stamps
 - Specialized pixel brushes including dithering and an arc tool
-- Snapping to grid (snap the brush indicator & turn off subpixel rendering) and snapping to angles
+- Snapping to angles and grids that aren't 1px
 - Smooth drawn position, mouse direction, or pressure sensitivity with the most recent X values
 - Ability to select color+alpha instead of just color with the color picker
 - Add color influence jitter
 - Mix percent of canvas color at click point with brush color. Jitter & tab pressure options
 - Lose x% of canvas color as you keep drawing (to simulate a dry brush). Jitter & tab pressure options
-- RGB and HSV channel locks
 
 **Options**
 - Alternative brush indicator option using a 50% transparent brush or the brush outline
@@ -139,7 +150,6 @@ These items can be completed at any time as convenient along the way to the majo
 - Automatic pixel grid display at 600%, a custom zoom, or never
 - Always display clipboard image: off, "if present", and "if present with matching size"
 - When a brush image can't be found by filepath, remove it automatically from custom brush images
-- Keep color/alpha from last run vs. copy user's primary/secondary color and alpha every time the plugin runs. This could be superceded by a good color palette design
 - Turn off confirmation on exit/escape key press, or turn on confirmation for clicks too
 
 **Usability**
@@ -164,5 +174,4 @@ These items can be completed at any time as convenient along the way to the majo
 
 **Miscellaneous**
 - Support major locales and actually reading current locale to select it
-- Numeric shortcut type that snaps to the nearest in a list of numbers if not aligned, else the next (up or down) in the list, and wraps or stops at the end. Would improve versatility with custom brush shortcuts
 - Command to reset brush size to physical image size
