@@ -18,7 +18,7 @@ The white rectangle is your image, also called the canvas. The rectangle centere
 
 Tablets are currently supported for Huion and Wacom using the WinTab API. At the moment, this includes position, pressure, and tablet button shortcuts. There are plans to include the Windows Ink API.
 
-![Plugin Layout](https://i.imgur.com/BsDlD7n.png)
+![Plugin Layout](https://i.imgur.com/vXvMhFI.png)
 
 ## Canvas Behavior
 ### Navigation
@@ -30,7 +30,6 @@ When zoomed in, you can move the image by panning. Use the middle mouse button o
 
 ### How to Draw
 Making a brush stroke is similar to Paint.Net. Panning is also automatic when drawing beyond the visible screen. The brush indicator will be hidden when drawing.
-> **Note:** Currently, when _Rotate With Mouse_ is checked, clicking and releasing without moving the mouse will not stamp the brush.  
 
 ### Drawing With a Selection
 If you select a region before opening the plugin, you will see everything around that area darkened. Changes you make in the darkened area will be discarded when you apply the plugin, since only the selected pixels are affected. The white area in the image below is the selected area.  
@@ -50,16 +49,16 @@ The tools located above the normal settings let you switch between various appli
 ![Tools](https://i.imgur.com/OUitMMx.png)
 
 *Brush*: Allows you to draw on the canvas. This is the default tool when starting the plugin.
-> **Tip:** Press B to switch to the brush tool.
+> **Tip:** Press B to switch to the brush tool. Press again to return.
 
 *Eraser*: Works exactly like the brush, except it erases wherever you draw. Instead of erasing to be fully transparent, this tool erases to reveal the image as it originally was when first starting the plugin. (Use the brush tool at full transparency in overwrite blend mode for typical erase behavior.)
-> **Tip:** Press E to switch to the erase tool.
+> **Tip:** Press E to switch to the erase tool. Press again to return.
 
 *Color Picker*: Replaces the current color with the color on the canvas where the user clicks, then switches to the previous tool. When this tool is active, left click anywhere on the canvas to copy the color at that point.
-> **Tip:** Press K to switch to the color picker tool.
+> **Tip:** Press K to switch to the color picker tool. Press again to return.
 
 *Set Origin*: Used exclusively with symmetry modes, this tool lets you change the point of symmetry. See the section below.
-> **Tip:** Press O to switch to the set origin tool.
+> **Tip:** Press O to switch to the set origin tool. Press again to return.
 
 ## Tools - Set Symmetry Origin
 When this tool is active, a crosshair will be displayed to show the symmetry origin (default is centered). Unless a symmetry mode is active, the crosshair will disappear when the tool is no longer selected.
@@ -92,7 +91,7 @@ Each section has its own settings.
 
 ## Basics Section
 
-![Basics section](https://i.imgur.com/slYDPtM.png)
+![Basics section](https://i.imgur.com/wgXKPwx.png)
 
 *1: Canvas Zoom*: This is how far zoomed in the current image is. 100% is normal. Larger values mean you've zoomed in much closer to the image and smaller values mean you've zoomed away.
 > **Tip:** Use Ctrl + Mouse Wheel, or Ctrl with the plus and minus keys (not numpad) to zoom in and out.
@@ -111,7 +110,7 @@ Each section has its own settings.
 
 *6: No Mixing*: To use the colors in a brush image instead of replacing it with the active color, turn off no mixing. When no mixing is off, you can decide how much of the active color to mix into the brush image. Example below.
 
-![No mixing off](https://i.imgur.com/c2svRkX.png)
+![No mixing off](https://i.imgur.com/oymArLN.png)
 
 *7: Brush Color*: Clicking this button opens a dialog box that lets you choose the color to use for the brush.
 
@@ -119,24 +118,25 @@ Each section has its own settings.
 
 *9: Hue, Sat, Val*: Only shown when No Mixing is off, these checkboxes determine which channels are affected by the active color. They stand for hue, saturation, and value. You can think of these as the color, the grayness of that color, and its brightness (all the way to white and black).
 
-*10: Blending Mode*: This dropdown lets you change the blending mode used by the brush tool when drawing.
-- Normal mode: same as Paint.Net's Normal blend mode. It acts as usual.
-- Overwrite mode: same as Paint.Net's Overwrite blend mode. Brush strokes replace the transparency with the chosen transparency.
+*10: Blending Mode*: This dropdown lets you change the blending mode used by the brush tool when drawing. The blending modes available are the same as in Paint.Net. See [the Paint.Net documentation page](https://www.getpaint.net/doc/latest/BlendModes.html).
 
-![overwrite blend mode](https://i.imgur.com/6qQ6RRh.png)
+![various blend modes](https://i.imgur.com/DMOBKZh.png)
 
-*11: Brush Transparency*: How transparent the brush stroke is. For example, at 255 transparency without any special blend modes, you won't see anything when you draw. At 0 transparency, the brush will be stamped at its normal opacity. At 128 transparency, it will appear half-transparent.
-> **Tip** You can hold Ctrl + A while moving the mouse wheel up and down to increase and decrease the transparency of the brush. Alternatively, Hold A and use [ to increase or ] to decrease it, and hold Ctrl to do it faster.
+*11: Brush Opacity*: The brush transparency. In normal blend mode, you get nothing at 0 opacity, half-transparency at 128, and full opacity at 255. This works by limiting how opaque pixels can be as you draw, which leads to flat evenly transparent regions. Some drawing programs call this phenomenon "wash". This is preferred for most brushes.
+> **Tip** You can hold Ctrl + O while moving the mouse wheel up and down to increase and decrease the opacity of the brush. Alternatively, Hold O and use [ to increase or ] to decrease it, and hold Ctrl to do it faster.
 
-*12: Brush Rotation*: This is the tilt of the brush, which goes from -180 to 180 degrees. Negative tilt rotates the image counter-clockwise and positive tilt rotates it clockwise.
+*12: Brush Flow*: A multiplier for brush transparency. It works similar to brush opacity, except that transparency is applied per stamp instead of for the whole brush stroke at once, which means they can overlap within the same brush stroke (and will get fully opaque, or as opaque as brush opacity allows, if both are used). Some drawing programs call this phenomenon "build-up". This is preferred for airbrush-style effects.
+> **Tip** You can hold Ctrl + F while moving the mouse wheel up and down to increase and decrease the opacity of the brush. Alternatively, Hold F and use [ to increase or ] to decrease it, and hold Ctrl to do it faster.
+
+*13: Brush Rotation*: This is the tilt of the brush, which goes from -180 to 180 degrees. Negative tilt rotates the image counter-clockwise and positive tilt rotates it clockwise.
 > **Tip** You can hold Ctrl + R while moving the mouse wheel up and down to tilt the brush counter-clockwise and clockwise; respectively. Alternatively, Hold R and use [ to increase or ] to decrease it, and hold Ctrl to do it faster.
 
-*13: Brush Size*: This determines how large the brush is (in pixels). You can see this by hovering the mouse over the canvas and looking at how large the rectangle is.
+*14: Brush Size*: This determines how large the brush is (in pixels). You can see this by hovering the mouse over the canvas and looking at how large the rectangle is.
 > **Tip** You can hold Ctrl + S while moving the mouse wheel up and down to increase and decrease the brush size; respectively. Alternatively, use [ to increase or ] to decrease it, and hold Ctrl to do it faster.
 
 ## Special Settings Section
 
-![Special settings section](https://i.imgur.com/qLnlPn9.png)
+![Special settings section](https://i.imgur.com/8dH9RwZ.png)
 
 *1: Minimum Draw Distance*: The mouse must move a certain number of pixels away from the last position that the brush was stamped at in order to stamp the brush again. This has the effect of making dotted trails as the mouse moves. When minimum draw distance is nonzero, a red circle will be displayed around the mouse with a size equal to the minimum draw distance, as a useful visual indicator. As soon as you cross the circle boundary, the brush will be stamped again.
 > **Tip:** With Brush Density set to 0, this setting lets you control exactly in pixels the amount of space between the centers of two brush stamps.
@@ -173,6 +173,11 @@ Each section has its own settings.
 *8: Lock Alpha*: When this checkbox is active, the alpha channel is locked so it cannot change. This can be useful when you only want to change the colors in the image without affecting the transparency, like when you have black text on a transparent background and you want to color it.
 
 ![lock alpha example](https://i.imgur.com/Tbeeyi4.png)
+
+*9: Lock RGB*: These checkboxes lock the red, green, and blue channels respectively. When these are active, the respective channel is locked so it cannot change. These are useful when you only want to change one or two channels while leaving others unaffected, like when you want to change the image colors in a precise way.
+
+*10: Lock HSV*: These checkboxes lock the hue (color spectrum), saturation (grayness), and value (brightness) respectively. When these are active, these values are locked so they cannot be changed. The RGB and these HSV channel locks combine well with blend modes to achieve different effects, or control the image colors in a precise way.
+> **Tip:** For hue, perfectly black/white/transparent pixels are considered red. For saturation, note that desaturated colors may look way closer than their saturated counterparts. Therefore, locking hue and saturation may lead to surprising (but correct) results.
 
 ## Jitter - Basics Section
 Every time the mouse moves as you draw, a number between 0 and the displayed value for one of these settings is generated. That number is used to change the default setting. This has the effect of visually 'jittering' the brush as you draw.
