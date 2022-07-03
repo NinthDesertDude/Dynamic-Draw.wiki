@@ -138,6 +138,196 @@ Each section has its own settings.
 
 ![Special settings section](https://i.imgur.com/8dH9RwZ.png)
 
+Effect filter: Lets you set any paint.net effect or adjustment to be drawn to the canvas using the brush. In this mode, inapplicable options such as color-related settings are disabled. The dropdown lets you set the effect settings (if any), while the settings button lets you adjust them. The effect is recomputed after every brush stroke, and after each undo/redo step (which can make it slow). Some effects are incompatible.
+<details>
+  <summary>Tested effect compatibility list</summary>
+  
+**Plugins that don't actually work in paint.net v4.3.11 natively**
+Asmageddon -> Strange Bulger
+Asmageddon -> Strange Bulger B
+Curtis -> Blur Map
+Curtis -> Channel Mask
+Curtis -> Displacement Map
+Curtis -> Equations
+Simon B -> That other app
+
+**Plugins that fail to work when selected**
+Asmageddon -> PS Only
+TechnoRobbo -> TR's Brush Strokes
+TechnoRobbo -> TR's DistortThis!
+TechnoRobbo -> TR's FreeWarp
+TechnoRobbo -> TR's SelfEeZ
+Toehead -> Barcode
+
+
+**Plugins that always crash to desktop**
+Boltbait -> Paste Alpha (hangs on re-render, conditionally hangs if no image is on clipboard)
+TechnoRobbo -> TR's Copy With Alpha (hangs on re-render, conditionally hangs if no image is on clipboard)
+TechnoRobbo -> TRs Displacement Map 3D (hangs)
+TechnoRobbo -> TR's Filaments (hangs)
+
+
+**Plugins that crash to desktop intermittently or conditionally**
+Asmageddon -> PS Mega (crashes on re-render)
+Boltbait -> From Clipboard (intermittent hang on re-render, conditionally hangs if no image is on clipboard)
+DYPY -> Spiral (intermittent crash when selected)
+Pyrochild -> Random Effect (fully works, but may randomize to an effect that doesn't)
+TechnoRobbo -> TR's Export Selection
+TechnoRobbo -> TR's Intensity Warp (conditionally hangs if no image is on clipboard)
+Toehead -> BlendModes Plus
+
+
+**Plugins that fail to render correctly / do anything**
+Ed Harvey -> Vitrious (does nothing)
+Ed Harvey -> White Balance (does nothing)
+Jesse Chunn -> Stencil (makes the canvas solid black)
+Tim! -> Rounded Rectangle (doesn't update preview when adjusting settings)
+
+
+
+List of all tested plugins by author (every usable plugin from every plugin pack thread):
+
+**BOLTBAIT'S PLUGIN PACK VERSION 5.2**
+Tested plugins: Black and White+, Color Balance, Combined Adjustments, Hue/Saturation+, Temperature/Tint, Transparency, Dream, Oil Painting+, Pastel, Gaussian Blur+, Complementary Colors, From Clipboard, From File, Bevel Object, Feather Object, Inner Shadow, Object Shadow, Object Shadow 3D, Outline Object, Pasta Alpha, Switch Alpha to Gray, Switch Gray to Alpha, Combined Adjustments, Level Horizon/Plumb Bob, Meme Maker, Remove Dust, Seam Carving - Horizontal, Seam Carving - Vertical, Sharpen Landscape, Vignette+, Calendar, Chart or Graph, Dimensions, Flames, Gradient, Grid/Checkerboard, Polygon/Stars, Bevel Selection, Blur Selection Edge, Feather Selection, Inner Shadow, Outline Selection, Floyd-Steinberg Dithering, Creative Text Pro, Outlined / Gradient Text, Paste Alpha
+
+
+
+**PYROCHILD'S PLUGINS 2020-11-21**
+Tested plugins: Color Match, Curves+, Gradient Mapping, Splatter, Gradient Blocks, Pixelate+, Jitter, Stitch, Outline Object, Trail, Film, Borders N' Shapes, Gradient Bars, Gradient Grid, Random Shape Fill, Grid Warp, Liquify, Smudge, Twist, Random Effect
+
+
+
+**RED OCHRE PLUGIN PACK 10.1**
+Tested plugins: TwoToneThreshold, ArtyThing, Contour, Cobweb, Scribble, Furblur, Overblur, EarthsnGreys, Psychocolour, Recolour Choice, Compo Grids, Poster, Vanishing Point, Aardvark, ClipDisplace, Squirkle Warp, CalliColour, Cuboids, Dryad, Facet, Gears, Gossamer, Helix, MultiSpline, slinky, String and Pin, NoiseChoice, Object Bevel, Object2colour, Objectedge, Compo tool, Bezncurve, Flourish, Gradients galore, Highlight, Squirkle, Table, Scintillate, ClipWarpNew, Alphathreshold, Selection2Clear
+
+
+
+**KRISVDM'S PLUGIN PACK v4.3.3.0**
+Tested plugins: Color Accent, Cyanotype, Duotone Ink on Paper, Duotone Light, Grayscale on Colored Paper, Make Color Transparent, Monochrome Ink on Paper, Sepia 2, Average Blur, Smart Blur, Zoom Blur, Drop Shadow, Center Both, Center Horizontally, Center Vertically, Horizontal: Left, Horizontal: Right, Vertical: Bottom, Vertical: Top, Fade Edge, Gradient, Gridlines
+
+
+
+**DYPY'S PLUGIN PACK 2014-05-04**
+Tested plugins: Black and Alpha+, Color Balance+, Alpha_to_0, Alpha_to_255, Metallize, 1px Expansion, Perspective, Rotate/Zoom+, AA's Assistant, Circle Text, RotateText, RotateTextSUI, Speech bubble, SpiralText, TextPlus, WaveText, WaveTextSUI, Multi-Threshold
+
+
+
+**MADJIK' ALL PLUGINS (2018-04-07) PACK V4.21e**
+Tested plugins: Color Zoom Blur, Gradient Blur, Change Extreme Colors, Color Aberration, Expand Color, Recolor Gray, Reverse Colors, Displacement, Distorting Mirror, Donut, Gravity, Kaleidoscope, Magnifier, Melting, Motion Sharpen, Oblique, Page Curl, Paneling, Polar transformation, Seamless Texture Maker, Sin Waves, Tiles Reflection XY, Tube Oblique, TwistZ with zoom, Water Reflection, Waves, Wet Floor reflection, Auto Chrome Noise, Smooth Noise, Bars, Buttons, Fractal curly tree, Fractal fern leaf, Frames, Grid  Checker Maker, Hexagonal Grid, KaleidoGen, Lens Flare, Polygons, Random Lines, Random Maze 1, Random Maze 2, Roses, Shapes, Sparkles, Spiral, Spirograph, SpiroShapes, Splashes, Stars, Volutes, Spot the Center, Majority, Overliner, Star Glow, Animal texture, Auto Chrome - Grain Filler, Color Modulo, Fractal attractor, Hilbert filling curve texture, Julia Plus, Light Rays, Moire, Nebulous, Newton Fractal, Perlin Texture, Radial Colors, Rainbow Twist, Regular Noise Texture, Tournesol, Vibrato, Fill from Palette, Generate 96 distinct colors, List of Palettes, XYCoords, Signature stamp
+
+
+
+**TECHNOROBBO'S PLUGIN PAK (June 3rd,2015)**
+Tested plugins: TR's Alpha Mapper, DH ShapeMaker, Line Tracer, TR's Brush Strokes, TR's Color Waves, TR's DoodleMatic, TRs Croquis, TR's TiltShift, CMY Ghost, Cycle HSV, FSPosterizer, Noise Bleacher, TR's BW Photo, TR's ColorizerHMS, TR's ColorReducer, TR's Contour Filler, TR's Coquin Filter, TR's Custom Palette Matcher, TR's Intense Filtration, Layer Cake, TR's DistortThis!, TR's Drum Skin, TR's Fish Eye, TR's FreeWarp, TR's Glass Vignette, TR's Intensity Warp, TR's Pixel Puller v1.1, TR's Pixel Pusher, TR's Radial Extruder, TR's ReverseFishEye, TR's ReverseFishEye35, TR's Smudger, TR's ZigZag, TRs Displacement Map 3D, TR's Filaments, TR's iPollock, TR's TreeMaker, TR's Kaboom, TR's KlumpNoiz, TR's Scatter, TR's AlphaCutter, TR's Keyframe, TR's PseudoSnap!, TR's Str8 Edge, TRs EFX, TR's Bokeh, TR's Dodge and Burn, TR's Film Stock, TR's FilmStrip, TR's PanoPDN, TR's Pixel Sharpener, TR's Portrait Retouch, TR's SelfEeZ, TR's SphereCuber, TR's Star Filter, Frames, TR's Custom Random Filler, TR's FireWorks, TR's Fuego, TR's Morpher, TR's Plasmatics v1.0, TR's Snow Flake Maker, TR's SplineMaster, TR's Strobe Motion, TR's Tesla Coil, TR's Third Dimension, TR's StrangeAttractor, TR's Copy with Alpha, TR's Export Selection, TR's Paste Fill, TR's Paste Frame, TR's Paste Warp, TR's QuickOutLiner, TR's Half Tone, TR's Tiled Pixels, TR's MonoLithic
+
+
+
+**SIMON B'S PLUGIN PACK 2014-06-22**
+Tested plugins: ThatOtherApp, Printer+, Find Edges, Olden, Extend Border, DragFrom
+
+
+
+**TANEL'S PHOTO AND COLOR PLUGINS 2012-03-05**
+Tested plugins: Color Mixer, Alpha Blur, Bidirectional Blur, Color to Alpha, Grain, Basic Adjustments, Black and White Converter, Eyeshine Removal, Local Contrast, Red Eye Quick Fix, Shadow / Highlight Recovery, Sharpen+
+
+
+
+**ED HARVEY EFFECTS v4.0 2012-02-13**
+Tested plugins: Vibrance, Simplify, Splinter, True Blur, Color Filter, Color Flip/Rotate, Color Tint, Extract Channel, Filtered Black and White, Invert Intensity, Single Hue, Solarize, Threshold, Vitrious, White Balance, Drop Ripple, Glass Blocks, InsideOut, Lens, MultiView Warp, Pixelate (Cairo Pentagonal), Pixelate (Hexagon), Ripple, Wobble, Cross Processing, Vignette EH, Halftone, Seismograph
+
+
+
+**ASMAGEDDON TOOLS PACK 11/15/07**
+Tested plugins: Alpha works, Channel multiplier, Channel Shift, Channel works+, Color Percentage+, From P to S, From P to S simple, HSV inversion, Hue (Red<--->Psychodelic), Hue Channeling multiply, Image coder, Inverto pushing, Inverto pushing Kaleidoscope, Inverto pushing plus, Multiplo uniqua, PS Mega, PS Only, Quadro Disorter, Quadro Disorter B, Render-Border, Render-Quadro bumperoo, Render-Quadro inverto, Render-Quadro sharper, RGB tricks, Strange Bulger, Strange Bulger B, Strange Bulger Kaleidoscope, Water
+
+
+
+**REMAKE'S PLUGIN PACK 1/22/22**
+Tested plugins: Alpha Transform, Dynamic Contrast, Intensity RGB, Saturation RGB, Transparency RGB, Color Sketch, Dragan Effect, Linocut, Reticulation, Scratch Art, Sponge, Averaged Color Blur, Color Range, Eliminate Dark/Light, Lines/Grid, Emboss+, Neon Edges, Center Lines
+
+
+
+**EER'S PLUGIN PACK 1/22/22**
+Tested plugins: CellMaker, ChessFEN, Fibonacci Fill, Organigram, Polaroid Frame, TileWorld, MathLaTex
+
+
+
+**TOE_HEAD2001'S PLUGINS (Sept 29, 2018)**
+Tested plugins: SubLCD, Gaussian Blur (Clamped), Distort This!, Droste, Screen Pixel, Blur Fill, Rubber Stamp, Green Tint Reduction, Inset Box Shadow, Barcode, Bulletin Board Trim, Coordinate Plane Points, Gingham, Isometric Cuboid, Jigsaw Puzzle, Pie Chart, Postage Stamp, Ruler, Spoked Wheel, Tattersall, Two-point Perspective, Radius Corners, Text Window, Tartan, BlendModes Plus, Quadrilateral Correction
+
+
+
+**ARGUSMAGNUS' PLUGIN PACK (2018/10/19)**
+Tested plugins: Unblend, Barcode, Band Pass Filter, High Pass Filter, Low Pass Filter, Edge Detect+, Fast Fourier Transform, Inverse Fast Fourier Transform
+
+
+
+**MCCREERY'S PLUGINS (3/23/21)**
+Tested plugins: Clean Transparent, Color Ramp, Erode, Isolate Channel, Move Seams, Outline, Remove Transparent
+
+
+
+**AHMED'S PLUGINS (3/23/21)**
+Tested plugins: posterize+, Cartoonize, InkSketch+, Apply Color, Quick Gravity, Vibration, Clarifaction+, Clarify, 
+
+
+
+**PERSON_321'S PLUGINS**
+Tested plugins: invert channels, Rainbow Loom, Sound waves, X Rainbow bars
+
+
+
+**CURTIS' PLUGIN PACK (3.5.4)**
+Tested plugins: Effects Lab, Blur Map, Selective Palette, Displacement Map, Jumble, Tile Image, Channel Mask, Equations, Fern Fractal, Rounded Rectangle, Dots
+
+
+
+**EVAN'S EFFECTS PLUGINS (Oct 16, 2012)**
+Tested plugins: Conditional Hue/Saturation, Quadrilateral Reshape, Mirror over line, Mirror bottom half over top half, Mirror top half over bottom half, Mirror left half over right half, Mirror right half over left half, 3D Object, Pie Chart, Polygonal Transparency
+
+
+
+**NULL54'S PLUGIN PACK (2019-09-14)**
+Tested plugins: 8bf Filter, Kuwahara
+
+
+
+**STUS EFFECTS (1/10/2010)**
+Tested plugins: Advanced Rotate, AlphaContrast, iPhone TabbarIcon Maker Alpha From RGB Intensity, Vignette1, RGB_Remap, Obscure
+
+
+
+**JESSE CHUNN PLUGIN PACK (3/8/2008)**
+Tested plugins: Stencil, Focal Point, Soften Edges, Bricks, Varicose, Color Replace
+
+
+
+**TOLI'S EFFECTS 2.0.2 FOR V4.0**
+Tested plugins: Smooth, 1st Diagonal Mirror, 2nd Diagonal Mirror, Horizontal Mirror, Vertical Mirror, Rotate 90 Clockwise, Rotate 180 Clockwise, Rotate 270 Clockwise, Engrave / Emboss, Mirror / Rotate
+
+
+
+**HARDWARE ACCELERATED BLUR PACK V3.2**
+Tested plugins: (GPU) Channel Blur, (GPU) Gaussian Blur, (GPU) Motion Blur, (GPU) Radial Blur, (GPU) Zoom Blur
+
+
+
+**COLOR TARGET PLUGIN PACK (13TH JULY 2008)**
+Tested plugins: Color Stretch, Color Target, Target Panel
+
+
+
+**MIKE RYAN'S PLUGIN'S (September 2, 2008)**
+Tested plugins: Input To Output, Invert Alpha, Brightness / Darkness to Alpha, Color Timming, Alias, Silhouette Plus
+
+
+
+**TIM'S EFFECTS (Feb 27 2017)**
+Tested plugins: Mosaic, Rounded Rectangle
+</details>
+
+![effect filter example](https://i.imgur.com/q5ur7ph.png)
+
 *1: Minimum Draw Distance*: The mouse must move a certain number of pixels away from the last position that the brush was stamped at in order to stamp the brush again. This has the effect of making dotted trails as the mouse moves. When minimum draw distance is nonzero, a red circle will be displayed around the mouse with a size equal to the minimum draw distance, as a useful visual indicator. As soon as you cross the circle boundary, the brush will be stamped again.
 > **Tip:** With Brush Density set to 0, this setting lets you control exactly in pixels the amount of space between the centers of two brush stamps.
 
