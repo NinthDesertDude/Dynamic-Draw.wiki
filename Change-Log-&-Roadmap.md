@@ -1,4 +1,8 @@
 ## Change Log
+### Version 3.3
+- _new_ Added an effect dropdown to select and apply filter effects using the brush. Certain incompatible effects are blacklisted
+- _tweak_ Significant speed increases for larger brush drawing due to parallelization
+
 ### Version 3.2
 - _new_ Added brush opacity. Brush transparency is now called brush flow. They work together
 - _new_ All remaining paint.net blend modes added. They work with channel locks. Works in all modes except eraser tool
@@ -143,6 +147,9 @@ These items can be completed at any time as convenient along the way to the majo
 - Add color influence jitter
 - Mix percent of canvas color at click point with brush color. Jitter & tab pressure options
 - Lose x% of canvas color as you keep drawing (to simulate a dry brush). Jitter & tab pressure options
+- Recreate the undo/redo stack, applying transforms to the brush stamp locations to losslessly rotate or scale
+- Recreate the undo/redo stack to export an animation of it
+- Implement this form of dynamic FX and similar: https://www.escapemotions.com/community/experiments/flame
 
 **Options**
 - Alternative brush indicator option using a 50% transparent brush or the brush outline
