@@ -124,8 +124,6 @@ The _feasible_ high-priority considerations largely center around more dynamic b
 Here are the items that should be done because, while they aren't bugs, the plugin doesn't feel as complete without these:
 
 - read whether dark mode is enabled in paint.net and adjust accordingly
-- right-click menu on the canvas should show a checkmark next to the current selection, if the UX design doesn't change
-- a button to update the brush definition should be made
 
 ## Roadmap - Future ideas
 These items can be completed at any time as convenient along the way to the major items. Some of them may happen, while others might not.
@@ -143,7 +141,6 @@ These items can be completed at any time as convenient along the way to the majo
 - Specialized pixel brushes including dithering and an arc tool
 - Snapping to angles and grids that aren't 1px
 - Smooth drawn position, mouse direction, or pressure sensitivity with the most recent X values
-- Ability to select color+alpha instead of just color with the color picker
 - Add color influence jitter
 - Mix percent of canvas color at click point with brush color. Jitter & tab pressure options
 - Lose x% of canvas color as you keep drawing (to simulate a dry brush). Jitter & tab pressure options
@@ -151,20 +148,11 @@ These items can be completed at any time as convenient along the way to the majo
 - Recreate the undo/redo stack to export an animation of it
 - Implement this form of dynamic FX and similar: https://www.escapemotions.com/community/experiments/flame
 
-**Options**
-- Alternative brush indicator option using a 50% transparent brush or the brush outline
-- Ability to turn off any HUD element e.g. symmetry lines
-- Automatic pixel grid display at 600%, a custom zoom, or never
-- Always display clipboard image: off, "if present", and "if present with matching size"
-- When a brush image can't be found by filepath, remove it automatically from custom brush images
-- Turn off confirmation on exit/escape key press, or turn on confirmation for clicks too
-
 **Usability**
-- Save the last viewed directory for adding brushes
+- Automatic pixel grid display at 600%, a custom zoom, or never
 - Save the custom color palette in colors dialog
 - Change the text on the colors button so it's legible when near middle gray
 - Scrollbars to pan more easily
-- Replace the right-click context menu on canvas with a dedicated button
 - right-click or double-click sliders to set exact values, or do it when using controls (like Blender)
 - Spacebar menu to execute commands (anything that could be a shortcut target)
 - Custom shortcuts, and allowing tablet buttons or mouse wheel to be included as triggers
@@ -172,13 +160,12 @@ These items can be completed at any time as convenient along the way to the majo
 - Simulate mouse click and positioning with tablet?
 - Track errors and keep them in a readable log accessible by a small button
 - Define brushes that don't change current brush image and/or color/alpha, rotation when selected
-- Set a bool for active editing when the plugin starts, unset it on close, and if it's ever true when the plugin starts, assume an unexpected crash. Prompt the user if they want to save the auto-recovered image (last in undo stack from earlier).
+- Set a bool for active editing when the plugin starts, unset it on close, and if it's ever true when the plugin starts, assume an unexpected crash. Prompt the user if they want to save the auto-recovered image (last in undo stack from earlier)
 - Import/export settings and brushes
 - Try to automatically load a brush from filepath if it's not loaded, when selecting a brush that uses it
 - Consider a way to rapidly create temporary brush images from the canvas (reintroduce temp brush handling, which definitely copies to a temp directory and sets filepath to it)
-- Sort brushes into folders for quicker traversal. Best idea is put the options in a right-click context menu or dock them in a listview, or float the listview on mouse enter/focus. Having collapsing names in-line isn't so good.
-- a toolbar at the top, above the tooltips. For all canvas options, color palette and wheel popout buttons, tools, and a good place for a settings gear icon and error list icon
+- Sort brushes into folders for quicker traversal. Best idea is put the options in a right-click context menu or dock them in a listview, or float the listview on mouse enter/focus. Having collapsing names in-line isn't so good
+- Add color palette and wheel popout buttons, tools, and error list icon to the top menu
 
 **Miscellaneous**
 - Support major locales and actually reading current locale to select it
-- Command to reset brush size to physical image size
