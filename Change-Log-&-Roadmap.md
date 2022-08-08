@@ -113,17 +113,11 @@
 ## Roadmap
 There is no set roadmap at the moment. Supporting layers is the highest priority, but layer data can't be read and recreating layers is both exhausting and doomed since there's no sane way to save them. Defining selections is also highly useful, but that work loses half its importance without layers.
 
-The _feasible_ high-priority considerations largely center around more dynamic behaviors, better tablet integration, better color palette / color selection, multi-image brushes, a spacebar menu for typing in commands, and much better shortcut experiences (customizable, with a high value right-click menu)
+The _feasible_ high-priority considerations largely center around more dynamic behaviors, better tablet integration, multi-image brushes, and a customizable high value right-click menu
 
 - Support tablets alternatively through the Windows Ink API, and add tablet button shortcut handling
-- Improved color selection, including both primary/secondary and color palettes / wheel
 - All brush images currently copy to a temp directory on load. Recreate only when the brushes un-virtualize.
 - Replace the right-click canvas menu with a high value customizable one that has recent colors / brushes / brush images
-
-## Roadmap - Should be done
-Here are the items that should be done because, while they aren't bugs, the plugin doesn't feel as complete without these:
-
-- read whether dark mode is enabled in paint.net and adjust accordingly
 
 ## Roadmap - Future ideas
 These items can be completed at any time as convenient along the way to the major items. Some of them may happen, while others might not.
@@ -150,12 +144,9 @@ These items can be completed at any time as convenient along the way to the majo
 
 **Usability**
 - Automatic pixel grid display at 600%, a custom zoom, or never
-- Save the custom color palette in colors dialog
-- Change the text on the colors button so it's legible when near middle gray
 - Scrollbars to pan more easily
 - right-click or double-click sliders to set exact values, or do it when using controls (like Blender)
-- Spacebar menu to execute commands (anything that could be a shortcut target)
-- Custom shortcuts, and allowing tablet buttons or mouse wheel to be included as triggers
+- Allowing tablet buttons to be identified in custom shortcuts
 - Undo/redo stack limit up to X images
 - Simulate mouse click and positioning with tablet?
 - Track errors and keep them in a readable log accessible by a small button
@@ -165,7 +156,6 @@ These items can be completed at any time as convenient along the way to the majo
 - Try to automatically load a brush from filepath if it's not loaded, when selecting a brush that uses it
 - Consider a way to rapidly create temporary brush images from the canvas (reintroduce temp brush handling, which definitely copies to a temp directory and sets filepath to it)
 - Sort brushes into folders for quicker traversal. Best idea is put the options in a right-click context menu or dock them in a listview, or float the listview on mouse enter/focus. Having collapsing names in-line isn't so good
-- Add color palette and wheel popout buttons, tools, and error list icon to the top menu
 
 **Miscellaneous**
 - Support major locales and actually reading current locale to select it
