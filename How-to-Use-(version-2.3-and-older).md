@@ -1,7 +1,7 @@
-[Get Dynamic Draw 2.3 here](https://drive.google.com/file/d/1HRc7n9BZ-NCrWktwTECnBUTejxskBYn0/view?usp=sharing) (this is the oldest version for people using legacy Paint.Net versions).
+[Get Dynamic Draw 2.3 here](https://github.com/NinthDesertDude/Dynamic-Draw/releases/download/v3.3/DynamicDraw.v3.3.zip) (this is an old version for people using legacy Paint.Net versions).
 
 # Overview
-> **Note:** These notes describe the old version of Dynamic Draw. [See the updated documentation here](https://github.com/NinthDesertDude/Dynamic-Draw/wiki/How-to-Use-Dynamic-Draw).
+> **Note:** These notes describe an old version of Dynamic Draw. [See the updated documentation here](https://github.com/NinthDesertDude/Dynamic-Draw/wiki/How-to-Use-Dynamic-Draw).
 
 Dynamic Draw is a drawing plugin that lets you draw using custom images with dynamic behavior that changes the settings of the brush as you draw. It's useful for making effects like sparks or rain, textures, and redundant objects like grass.
 
