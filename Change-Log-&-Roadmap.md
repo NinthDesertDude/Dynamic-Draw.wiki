@@ -1,4 +1,34 @@
 ## Change Log
+### Version 4.0
+- _new_ Customize keyboard shortcuts dialog, exposing all of it including action data
+- _new_ Supports user secondary color
+- _new_ Themeing for light/dark mode added to Options menu
+- _new_ Generated palettes (between primary/secondary colors) and user palettes
+- _new_ Added a line tool
+- _new_ Added a clone stamp tool (has issues)
+- _tweak_ Rewritten UI supporting dark mode, Blender-inspired sliders, a nice color wheel
+  - _tweak_ Changed the lock alpha/rgb/hsv checkboxes to toggle buttons with lock/unlock icons
+  - _tweak_ Changed trackbars to sliders + directly type values while hovered, enter to confirm
+  - _new_ Button to save current brush settings
+  - _tweak_ Keyboard shortcuts in tooltips are dynamic, showing all shortcuts + user shortcuts
+  - _tweak_ Many important functions moved to top menubar and Options button + these new functions:
+    - _new_ "Reset canvas" action
+    - _new_ In canvas background, "Use clipboard as image only if same size"
+    - _new_ Brush indicator can be a brush preview
+    - _new_ Show symmetry lines when in use
+    - _new_ Show the circle for minimum draw distance when in use
+    - _new_ Color picker copies transparency
+    - _new_ Color picker switches to last tool when used
+    - _new_ Remove brush image paths when not found
+    - _new_ Don't ask to confirm when closing/saving
+- _tweak_ Canvas zoom shortcut snaps to 100% when passing by it
+- _tweak_ Brush rotation shortcuts go by 15 instead of 20 by default
+- _tweak_ Shortcut system allows mouse wheel, any number of keys
+- _tweak_ Settings are now in Documents/paint.net User Files and stored as .json
+- _tweak_ Ctrl+left click to pan was removed
+- _bugfix_ Color picker is now pixel-perfect for unrotated canvases (still wrong on rotated canvases)
+- _bugfix_ User color is correctly restored with saved brushes
+
 ### Version 3.3
 - _new_ Added an effect dropdown to select and apply filter effects using the brush. Certain incompatible effects are blacklisted
 - _tweak_ Significant speed increases for larger brush drawing due to parallelization
