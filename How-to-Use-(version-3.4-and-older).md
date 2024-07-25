@@ -1,11 +1,10 @@
 [Get Dynamic Draw 3.3 here](https://github.com/NinthDesertDude/Dynamic-Draw/releases/download/v3.3/DynamicDraw.v3.3.zip) (this is the oldest version for people using legacy Paint.Net versions).
 
-# Overview
-> **Note:** These notes describe an old version of Dynamic Draw. [See the updated documentation here](https://github.com/NinthDesertDude/Dynamic-Draw/wiki/How-to-Use-Dynamic-Draw).
-
 ![Dynamic draw](https://i.imgur.com/cmp0Cqr.png)
 
 # Overview
+> **Note:** These notes describe an old version of Dynamic Draw. [See the updated documentation here](https://github.com/NinthDesertDude/Dynamic-Draw/wiki/How-to-Use-Dynamic-Draw).
+
 Dynamic Draw is a plugin that can be installed alongside Paint.Net that enables much more in-depth illustration as well as tablet drawing. It's useful for making effects like hearts or rain, textures, and repetitive textures like grass. Major features:
 - Custom brushes and brush images
 - Dynamic behaviors
