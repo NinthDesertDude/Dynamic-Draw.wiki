@@ -74,11 +74,11 @@ The options button in the toolbar is where all settings/preferences are.
 ![Brush images and palettes dialog](https://i.imgur.com/0flUYrs.png)
 
 *Keyboard shortcuts*: Opens the keyboard shortcuts dialog that lets you make shortcuts derived from the built-in ones, or create/edit custom ones. Existing shortcuts are shown in a box by name (prefixed with "built-in" if true), followed by its shortcut sequence and any action data associated to it below. When you select a shortcut, all that data is reflected in the editable boxes below (if you select a shortcut after editing any details, you'll be prompted if you want to discard the changes).  
-- "Uses wheel?" makes the mouse wheel part of the shortcut when selected (in the directions you allow).
+- "wheel up" and "wheel down" add the mouse wheel to the shortcut when selected.
 
 ![Keyboard shortcuts dialog](https://i.imgur.com/tvnaRoT.png)
 
-To edit or create a shortcut, give it a name, set the command (the action you want to take), and set the action data as applicable. Then click the box below the Command dropdown to record the keys for your new shortcut.
+To edit or create a shortcut, give it a name, set the command (the action you want to take), and set the action data as applicable. Then click the box below the Command dropdown to record the keys for your new shortcut. You can also edit multiple at once (only for simple changes).
 
 ![Recording a keyboard shortcut](https://i.imgur.com/2hlT9Bt.png)
 
