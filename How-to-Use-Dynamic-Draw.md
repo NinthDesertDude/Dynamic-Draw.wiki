@@ -501,7 +501,8 @@ Tested plugins: Mosaic, Rounded Rectangle
 
 Every time the mouse moves as you draw, a number between 0 and the displayed value for one of these settings is generated. That number is used to change the default setting. This has the effect of visually 'jittering' the brush as you draw.
 
-![Jitter - Basics section](https://i.imgur.com/ptmR5Qc.png)
+![Jitter - Basics section](https://i.imgur.com/ptmR5Qc.png)  
+![Jitter basics in use](https://github.com/user-attachments/assets/a203972f-f7a1-40dd-ada5-976797688dcf)
 
 Sliders that cause basic attributes of the brush to be randomly different as you draw.
 
@@ -513,15 +514,11 @@ Sliders that cause basic attributes of the brush to be randomly different as you
 
 *4, Random Rotate Right*: As you draw, the brush is randomly tilted clockwise by up to this many degrees.
 
-![random angle example](https://github.com/user-attachments/assets/c0f3ce34-5cfc-4e73-8d67-2c9e1930f0c4)
-
-*5, Random Min Alpha*: As you draw, the brush is randomly up to this much more transparent.
+*5, Random Flow Loss*: As you draw, the brush is randomly up to this much more transparent.
 
 *6, Horizontal Spray*: As you draw, the brush is moved horizontally left or right up to % amount of the canvas size. Note that on a rotated canvas, 100% may reach past or fail to reach the edges of the canvas.
 
 *7, Vertical Spray*: As you draw, the brush is moved vertically up and down up to % amount of the canvas size. Note that on a rotated canvas, 100% may reach past or fail to reach the edges of the canvas.
-
-![random spray example](https://github.com/user-attachments/assets/211bbf51-9d0b-42c2-a0b8-0fbba4d68a3a)
 
 </details>
 <details>
@@ -529,20 +526,21 @@ Sliders that cause basic attributes of the brush to be randomly different as you
 
 Sliders that cause the color of the brush to be randomly different as you draw. These options work like the options in the Jitter - Basics section, but deal with the color of the brush. These options are unavailable when colorize brush is off, or when using tools that don't involve color such as erase.
 
-![Jitter Color Section](https://i.imgur.com/cZ0I2zV.png)
+![Jitter Color Section](https://i.imgur.com/cZ0I2zV.png)  
+![Jitter color in use](https://github.com/user-attachments/assets/137aa37a-17c3-4463-b94b-5fb86d54f812)
 
-*1, Red Jitter*: As you draw, the redness in brush stamps of the image is randomly decreased (first slider) and increased (second slider) by this much.
+*1 & 2, Red Jitter*: As you draw, the redness in brush stamps of the image is randomly decreased (first slider) and increased (second slider) by this much.
 
-*2, Green Jitter*: As you draw, the greenness in brush stamps of the image is randomly decreased (first slider) and increased (second slider) by this much.
+*3 & 4, Green Jitter*: As you draw, the greenness in brush stamps of the image is randomly decreased (first slider) and increased (second slider) by this much.
 
-*3, Blue Jitter*: As you draw, the blueness in brush stamps of the image is randomly decreased (first slider) and increased (second slider) by this much.
+*5 & 6, Blue Jitter*: As you draw, the blueness in brush stamps of the image is randomly decreased (first slider) and increased (second slider) by this much.
 
-*4, Hue Jitter*: As you draw, the hue in brush stamps of the image is randomly decreased (first slider) and increased (second slider) by this much. This step is performed after RGB jitter.
+*7 & 8, Hue Jitter*: As you draw, the hue in brush stamps of the image is randomly decreased (first slider) and increased (second slider) by this much. This step is performed after RGB jitter.
 > **Tip:** Hue jitter does not "wrap around" the spectrum, so if you have a red brush (hue of zero) and raise the first slider, you will see no change.
 
-*5, Saturation Jitter*: As you draw, the saturation in brush stamps of the image is randomly grayer (first slider) and more vibrant (second slider) by this much. This step is performed after RGB jitter.
+*9 & 10, Saturation Jitter*: As you draw, the saturation in brush stamps of the image is randomly grayer (first slider) and more vibrant (second slider) by this much. This step is performed after RGB jitter.
 
-*6, Value Jitter*: As you draw, the brightness in brush stamps of the image is randomly darker (first slider) and brighter (second slider) by this much. This step is performed after RGB jitter.
+*11 & 12, Value Jitter*: As you draw, the brightness in brush stamps of the image is randomly darker (first slider) and brighter (second slider) by this much. This step is performed after RGB jitter.
 </details>
 <details>
 <summary><h2>Section - Shift Basics</h2></summary>
