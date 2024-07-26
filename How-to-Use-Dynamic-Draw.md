@@ -43,11 +43,18 @@ If you select a region before opening the plugin, you will see everything around
 ![Selection on Canvas](http://i.imgur.com/Je9LrXr.png)
 
 ### Setting the Canvas Background  
-Dynamic Draw is restricted to the *one* layer you're working on when you start it, but it valuable to see what's beneath while drawing, so as a workaround it can display the image on your clipboard beneath your canvas. You can change this behavior from the Options button in the menubar.
+This plugin is restricted to the *one* layer you're working on when you start it, but it valuable to see what's beneath while drawing, so as a workaround it can display the image on your clipboard beneath your canvas. You can change this behavior from the Options button in the menubar.
 
 > **Tip:** When working with multiple layers, to see the layers underneath the current layer, merge them down before opening the plugin, copy the merged layer, and undo the merge. Now that it's on the clipboard, open the plugin and right-click to set the image on the clipboard. You can now see the layers underneath the current layer.
 
 ![Canvas Background Options](https://i.imgur.com/GlQIu3e.png)
+
+### Executing commands
+Press `/` anywhere to access the global command search. Type or use the dropdown, then press enter to execute the shortcut.
+
+![image](https://github.com/user-attachments/assets/d2038cee-ee2c-467c-bb69-d3d2625b7302)
+
+
 </details>
 
 ![Toolbar](https://i.imgur.com/AMZDApy.png)
@@ -246,13 +253,13 @@ The dialog itself shows a color wheel to select your desired hue/saturation, nex
 
 When this tool is active, a crosshair will be displayed to show the symmetry origin (default is centered). The crosshair remains visible while using the brush tool if a symmetry mode is active (default behavior).
 
-![Symmetry Origin Crosshair](https://i.imgur.com/KKf6tx0.png)
+![Symmetry Origin Crosshair](https://github.com/user-attachments/assets/1f3020de-aa81-4972-8ba3-edbf3d1660db)
 
 For all symmetry modes except multi-point ("Symmetry: At Points"), you can click to change the symmetry origin.
 
 For multi-point symmetry, left-clicking adds a point and right-clicking near a point removes it. Press Ctrl + Right click to remove all points in symmetry origin mode with multipoint symmetry. Below is an example of drawing with multi-point symmetry.
 
-![multi-point symmetry drawing](https://i.imgur.com/Tjl1Fpf.png)
+![multi-point symmetry drawing](https://github.com/user-attachments/assets/695d939b-71f5-4596-8d8c-bba30ff0db05)
 </details>
 
 ![Sections](https://i.imgur.com/azB0Be1.png)
@@ -442,18 +449,18 @@ Tested plugins: Input To Output, Invert Alpha, Brightness / Darkness to Alpha, C
 Tested plugins: Mosaic, Rounded Rectangle
 </details>
 
-![effect filter example](https://i.imgur.com/q5ur7ph.png)
+![effect filter example](https://github.com/user-attachments/assets/2e39464a-3c3c-4d87-bba3-5ba5f81e8d0f)
 
 *2: Minimum Draw Distance*: The mouse must move a certain number of pixels away from the last position that the brush was stamped at in order to stamp the brush again. This has the effect of making dotted trails as the mouse moves. When minimum draw distance is nonzero, a red circle will be displayed around the mouse with a size equal to the minimum draw distance, as a useful visual indicator. As soon as you cross the circle boundary, the brush will be stamped again.
 > **Tip:** With Brush Density set to 0 (max), this setting lets you control exactly in pixels the amount of space between the centers of two brush stamps.
 
-![min draw distance example](https://i.imgur.com/gkir6T2.png)
+![min draw distance example](https://github.com/user-attachments/assets/39151866-388d-491d-bf02-c9ab5e6ac781)
 
 *3, Auto Manage Density*: When true, the brush density slider will be disabled and automatically update based on the current brush size at any time. At brush size 1, if the brush density is auto-managed, the Jagged smoothing mode will be used to ensure a clean line when drawing (otherwise, it would be oddly transparent where the brush is stamped between pixels, due to sub-pixel rendering).
 
 *4, Brush Stroke Density*: Controls the amount of space between brush stamps, as a fraction of the brush's size. A density of 1 is the full brush width, 2 is half the brush width (so twice as dense), 3 is a third the brush width and so on. This allows lines to remain smooth when the mouse is moved quickly, though they may be angular. A brush density of 0 is special and means that as long as the mouse is moving, the brush will be stamped. This mode doesn't draw uniformly, so it may become dotty based on lag and mouse speed.
 
-![brush stroke density example](https://i.imgur.com/31UfMec.png)
+![brush stroke density example](https://github.com/user-attachments/assets/65f6f2e3-cd4b-420f-923f-40740adee536)
 
 *5, Brush Smoothing*: This setting controls how anti-aliasing is applied to each brush stroke. When you click on the button, a list drops down with options to choose the anti-aliasing amount.
 - High: If the brush is resized or scaled while drawing, it uses a slow cubic filter that produces smoothed results.
@@ -466,7 +473,7 @@ Tested plugins: Mosaic, Rounded Rectangle
 - At Points: Draws the brush stroke at offset locations from itself. The points will be overlayed on the canvas for easier use. You must use the Set Origin tool with multipoint symmetry on to set these points.
 - Radial: Draws the brush stroke at radial offsets from the origin point, like wheel spokes.
 
-![symmetry example](https://i.imgur.com/36bnoEe.png)
+![symmetry example](https://github.com/user-attachments/assets/fa6dd13e-34a8-4e35-943e-bb689458d2e0)
 
 *7, Seamless Drawing*: When this checkbox is active, the parts of a brush stroke that would go beyond the edge of the canvas get copied to the other side. Seamlessness is only guaranteed when the parts drawn over the edge are smaller than the canvas dimensions. The effect is that if you tiled the image horizontally and/or vertically (meaning, put copies of it edge-to-edge), you wouldn't see any seam. This is useful with textures, wallpaper designs, etc. Here's an example showing the drawing (left) and how it's naturally seamless (right)
 
@@ -474,13 +481,15 @@ Tested plugins: Mosaic, Rounded Rectangle
 
 *8, Rotate With Mouse*: When this checkbox is active, the current brush will be rotated to follow the motion of the mouse. It's assumed that if the image looks like it points somewhere that it must point to the right for this to work properly. If the image doesn't point to the right, change the brush rotation under the Basics section until it does.
 
-![rotate with mouse example](https://i.imgur.com/NOqGVxl.png)
+![rotate with mouse example](https://github.com/user-attachments/assets/826fde44-e8f3-46e1-8e41-297b322ae073)
 
 *9, Checkered Dithering*: When this checkbox is active, only every other pixel is drawn, in a checkerboard fashion. This is useful for dithering in pixel art, especially when Smoothing is set to Jagged.
 
+![checkered dithering example](https://github.com/user-attachments/assets/ca6280e2-c155-4ca5-80b8-d5075bd54273)
+
 *10, Lock Alpha*: When this checkbox is active, the alpha channel is locked so it cannot change. This can be useful when you only want to change the colors in the image without affecting the transparency, like when you have black text on a transparent background and you want to color it.
 
-![lock alpha example](https://i.imgur.com/Tbeeyi4.png)
+![lock alpha example](https://github.com/user-attachments/assets/4136d532-feb4-48e4-87db-86610878d693)
 
 *11, Lock RGB*: These checkboxes lock the red, green, and blue channels respectively. When these are active, the respective channel is locked so it cannot change. These are useful when you only want to change one or two channels while leaving others unaffected, like when you want to change the image colors in a precise way.
 
@@ -504,7 +513,7 @@ Sliders that cause basic attributes of the brush to be randomly different as you
 
 *4, Random Rotate Right*: As you draw, the brush is randomly tilted clockwise by up to this many degrees.
 
-![random angle example](https://i.imgur.com/NSJeHMU.png)
+![random angle example](https://github.com/user-attachments/assets/c0f3ce34-5cfc-4e73-8d67-2c9e1930f0c4)
 
 *5, Random Min Alpha*: As you draw, the brush is randomly up to this much more transparent.
 
@@ -512,7 +521,7 @@ Sliders that cause basic attributes of the brush to be randomly different as you
 
 *7, Vertical Spray*: As you draw, the brush is moved vertically up and down up to % amount of the canvas size. Note that on a rotated canvas, 100% may reach past or fail to reach the edges of the canvas.
 
-![random spray example](https://i.imgur.com/Jukaqdc.png)
+![random spray example](https://github.com/user-attachments/assets/211bbf51-9d0b-42c2-a0b8-0fbba4d68a3a)
 
 </details>
 <details>
@@ -548,6 +557,8 @@ Sliders that cause basic attributes of the brush to continually increase or decr
 
 *3, Alpha Shift*: The transparency of the brush changes increases or decreases by the chosen amount as you draw. If it becomes fully transparent, it begins to become opaque again, and vice versa. ("Alpha" is another name for transparency.)
 
+![shift examples](https://github.com/user-attachments/assets/ea952709-b0d3-431e-92d0-98b1f99e591f)
+
 </details>
 <details>
 <summary><h2>Section - Tablet Assign Pressure</h2></summary>
@@ -582,11 +593,11 @@ These are the influence methods available in the dropdown:
 *4, Save New Brush*: Creates a new custom brush with the given name. All the current settings become the settings of that brush, and it will be added to the bottom of the brushes box. When you select it in the future, your settings will change to match that brush's settings.
 </details>
 <details>
-<summary><h2>Finish and Cancel</h2></summary>
+<summary><h2>Done and Cancel</h2></summary>
 
-![Finish, cancel](https://i.imgur.com/HqQ2IZI.png)
+![Done, cancel](https://github.com/user-attachments/assets/f0908c03-023c-463f-95f7-f0f46b2187e6)
 
-*Finish and Cancel*: Once you're done with the plugin, click the Finish button to apply all changes from the plugin and close it. Click cancel to discard those changes instead. You can also press enter to apply the plugin, or escape to cancel it. All settings are saved between uses of the plugin when changes are saved.  
+*Done and Cancel*: Once you're done with the plugin, click the Finish button to apply all changes from the plugin and close it. Click cancel to discard those changes instead. You can also press enter to apply the plugin, or escape to cancel it. All settings are saved between uses of the plugin when changes are saved.  
 > **Tip:** Pressing enter or escape after making changes when the button is not focused will prompt if you want to return or not.
 
 </details>
