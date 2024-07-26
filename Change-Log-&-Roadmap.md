@@ -1,5 +1,6 @@
 ## Change Log
 ### Version 4.0
+- _new_ Global command lookup/execution invoked with /
 - _new_ Customize keyboard shortcuts dialog, exposing all of it including action data
 - _new_ Supports user secondary color
 - _new_ Themeing for light/dark mode added to Options menu
