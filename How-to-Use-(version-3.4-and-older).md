@@ -1,4 +1,4 @@
-[Get Dynamic Draw 3.3 here](https://github.com/NinthDesertDude/Dynamic-Draw/releases/download/v3.3/DynamicDraw.v3.3.zip) (this is the oldest version for people using legacy Paint.Net versions).
+[Get Dynamic Draw 3.3 here](https://github.com/NinthDesertDude/Dynamic-Draw/releases/download/v3.3/DynamicDraw.v3.3.zip) (this is an old version for people using legacy Paint.Net versions).
 
 ![Dynamic draw](https://i.imgur.com/cmp0Cqr.png)
 
