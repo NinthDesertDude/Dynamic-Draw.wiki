@@ -142,19 +142,23 @@
 - _bugfix_ Loading, undo, and redo don't have transparency issues any more. Finalizing and drawing still do.
 
 ## Roadmap
-There is no set roadmap at the moment. Supporting layers is the highest priority, but layer data can't be read and recreating layers is both exhausting and doomed since there's no sane way to save them. Defining selections is also highly useful, but that work loses half its importance without layers.
+Known current work:
+- Add multi-image brushes. This work requires associated dynamic behaviors to be meaningful
+- A plugin system with GUI integrations and bound controls for user interaction
+- Generalize bundle loading and handle import/export
+
+There is no set roadmap at the moment. Supporting layers is a high priority, but layer data can't be written and recreating layers is both exhausting and doomed since there's no sane way to save them. Defining selections is also highly useful, but that work loses half its importance without layers.
 
 The _feasible_ high-priority considerations largely center around more dynamic behaviors, better tablet integration, multi-image brushes, and a customizable high value right-click menu
 
 - Support tablets alternatively through the Windows Ink API, and add tablet button shortcut handling
 - All brush images currently copy to a temp directory on load. Recreate only when the brushes un-virtualize.
-- Replace the right-click canvas menu with a high value customizable one that has recent colors / brushes / brush images
+- Reintroduce the right-click canvas menu as a high value customizable one that has recent colors / brushes / brush images
 
 ## Roadmap - Future ideas
 These items can be completed at any time as convenient along the way to the major items. Some of them may happen, while others might not.
 
 **Dynamism**
-- Add multi-image brushes. This work requires associated dynamic behaviors to be meaningful
 - Add "on brush stroke" for dynamic behavior triggers
 - Add distance from stroke start, speed, direction, time, and interval time for dynamic behavior strength
 - Add tablet pressure curves and adjustable deadzones to the main tablet pressure reading
@@ -176,14 +180,12 @@ These items can be completed at any time as convenient along the way to the majo
 **Usability**
 - Automatic pixel grid display at 600%, a custom zoom, or never
 - Scrollbars to pan more easily
-- right-click or double-click sliders to set exact values, or do it when using controls (like Blender)
 - Allowing tablet buttons to be identified in custom shortcuts
 - Undo/redo stack limit up to X images
 - Simulate mouse click and positioning with tablet?
 - Track errors and keep them in a readable log accessible by a small button
 - Define brushes that don't change current brush image and/or color/alpha, rotation when selected
 - Set a bool for active editing when the plugin starts, unset it on close, and if it's ever true when the plugin starts, assume an unexpected crash. Prompt the user if they want to save the auto-recovered image (last in undo stack from earlier)
-- Import/export settings and brushes
 - Try to automatically load a brush from filepath if it's not loaded, when selecting a brush that uses it
 - Consider a way to rapidly create temporary brush images from the canvas (reintroduce temp brush handling, which definitely copies to a temp directory and sets filepath to it)
 - Sort brushes into folders for quicker traversal. Best idea is put the options in a right-click context menu or dock them in a listview, or float the listview on mouse enter/focus. Having collapsing names in-line isn't so good
